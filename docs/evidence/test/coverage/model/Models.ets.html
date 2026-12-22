@@ -1,0 +1,2429 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Import style -->
+  <link rel="stylesheet" href="../index.css" />
+  <link rel="stylesheet" href="../prettify.css" />
+  <!-- Import Vue 3 -->
+  <script src="../vue.global.prod.js"></script>
+  <!-- Import component library -->
+  <script src="../index.full.min.js"></script>
+  <script src="../prettify.js"></script>
+  <meta charset="UTF-8">
+  <title>Coverage</title>
+</head>
+
+<body>
+  <div id="app" class="common-layout">
+    <el-container>
+      <el-header>
+        <el-row :gutter="10">
+          <el-col :span="5">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <el-link type="primary" :href="relativeHome">
+                    <h2>&lt;</h2>
+                  </el-link>
+                </el-text></div>
+              <div><el-text class="mx-1 "><h2>{{title}}</h2></el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info"></el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.functions.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Functions</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.functions.covered}}/{{file.summary.functions.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.branches.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Branches</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.branches.covered}}/{{file.summary.branches.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.lines.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Lines</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.lines.covered}}/{{file.summary.lines.total}}</el-text></div>
+            </el-space>
+          </el-col>
+        </el-row>
+        <el-divider />
+      </el-header>
+      <el-main>
+        <el-row>
+        </el-row>
+        <pre>
+          <table class="coverage">
+            <tr>
+              <td class="line-count quiet">
+                <pre class="prettyprint lang-js">
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4058x</span>
+<span class="cline-any cline-yes">4058x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">125x</span>
+<span class="cline-any cline-yes">125x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">125x</span>
+<span class="cline-any cline-yes">125x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">124x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2876x</span>
+<span class="cline-any cline-yes">2876x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2869x</span>
+<span class="cline-any cline-yes">2869x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4304x</span>
+<span class="cline-any cline-yes">4304x</span>
+<span class="cline-any cline-yes">1932x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2372x</span>
+<span class="cline-any cline-yes">642x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1730x</span>
+<span class="cline-any cline-yes">1730x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">227x</span>
+<span class="cline-any cline-yes">227x</span>
+<span class="cline-any cline-yes">227x</span>
+<span class="cline-any cline-yes">227x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">225x</span>
+<span class="cline-any cline-yes">225x</span>
+<span class="cline-any cline-yes">225x</span>
+<span class="cline-any cline-yes">225x</span>
+<span class="cline-any cline-yes">225x</span>
+<span class="cline-any cline-yes">225x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1090x</span>
+<span class="cline-any cline-yes">1090x</span>
+<span class="cline-any cline-yes">1090x</span>
+<span class="cline-any cline-yes">4360x</span>
+<span class="cline-any cline-yes">4360x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1090x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">64409x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6187x</span>
+<span class="cline-any cline-yes">6187x</span>
+<span class="cline-any cline-yes">6187x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9711x</span>
+<span class="cline-any cline-yes">9711x</span>
+<span class="cline-any cline-yes">9711x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">6187x</span>
+<span class="cline-any cline-yes">6187x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">9711x</span>
+<span class="cline-any cline-yes">9711x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4425x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">881x</span>
+<span class="cline-any cline-yes">881x</span>
+<span class="cline-any cline-yes">4417x</span>
+<span class="cline-any cline-yes">4417x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">881x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">190587x</span>
+<span class="cline-any cline-yes">190587x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-yes">444679x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-yes">381156x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-yes">2476x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">63525x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">650x</span>
+<span class="cline-any cline-yes">650x</span>
+<span class="cline-any cline-yes">650x</span>
+<span class="cline-any cline-yes">63318x</span>
+<span class="cline-any cline-yes">63318x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">650x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">445x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">237x</span>
+<span class="cline-any cline-yes">237x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">237x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">237x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">82x</span>
+<span class="cline-any cline-yes">82x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">82x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">403x</span>
+<span class="cline-any cline-yes">403x</span>
+<span class="cline-any cline-yes">403x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">403x</span>
+<span class="cline-any cline-yes">403x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">868x</span>
+<span class="cline-any cline-yes">868x</span>
+<span class="cline-any cline-yes">868x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">868x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-yes">18x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-yes">48x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-yes">42x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-yes">46x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">16x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+                </pre>
+        </td>
+        <td class="text">
+          <pre class="prettyprint linenums lang-js">
+/** 
+ * Models.ets 
+ * M2 单一契约源：E1~E11 数据实体、目录常量、5 条预置规则、3 组场景、 
+ * 默认状态，以及深拷贝 / 区间钳制 / 规则校验 / 白名单反序列化等纯函数。 
+ * 
+ * 约束：零系统依赖、零装饰器、无 enum、无 any、无 Map（统一 Record）。 
+ * 本文件可在无 ArkUI / 无 Kit 运行时的 Local Unit Test 环境直接加载。 
+ */ 
+ 
+// ======================== 字符串字面量联合（不使用 enum） ======================== 
+ 
+export type DeviceId = &#39;light&#39; | &#39;fan&#39; | &#39;ac&#39; | &#39;curtain&#39;; 
+export type EnvField = &#39;temperature&#39; | &#39;humidity&#39; | &#39;illuminance&#39;; 
+export type CompareOp = &#39;GT&#39; | &#39;GTE&#39; | &#39;LT&#39; | &#39;LTE&#39; | &#39;EQ&#39;; 
+export type RuleLogic = &#39;AND&#39;; 
+export type LogStatus = &#39;APPLY&#39; | &#39;SUPPRESSED&#39; | &#39;NO_CHANGE&#39;; 
+export type SceneId = &#39;A&#39; | &#39;B&#39; | &#39;C&#39; | &#39;CUSTOM&#39;; 
+ 
+/** E2：设备状态映射，按红线要求使用 Record 而非 Map。 */ 
+export type DeviceStateMap = Record&lt;string, string&gt;; 
+ 
+// ======================== E1~E11 数据实体 ======================== 
+ 
+/** E1 环境快照。 */ 
+export interface EnvironmentSnapshot { 
+  temperature: number; 
+  humidity: number; 
+  illuminance: number; 
+  updatedAt: number; 
+} 
+ 
+/** E4 规则条件。 */ 
+export interface Condition { 
+  field: EnvField; 
+  op: CompareOp; 
+  threshold: number; 
+} 
+ 
+/** E5 规则动作。 */ 
+export interface RuleAction { 
+  deviceId: string; 
+  targetState: string; 
+} 
+ 
+/** E3 规则。 */ 
+export interface Rule { 
+  id: string; 
+  name: string; 
+  enabled: boolean; 
+  priority: number; 
+  logic: string; 
+  conditions: Condition[]; 
+  actions: RuleAction[]; 
+  createdAt: number; 
+  updatedAt: number; 
+} 
+ 
+/** E6 条件追踪（含未通过项）。 */ 
+export interface ConditionTrace { 
+  ruleId: string; 
+  field: string; 
+  op: string; 
+  threshold: number; 
+  actual: number; 
+  passed: boolean; 
+} 
+ 
+/** E7 冲突裁决日志条目。 */ 
+export interface LogEntry { 
+  seq: number; 
+  ruleId: string; 
+  ruleName: string; 
+  priority: number; 
+  actionIndex: number; 
+  deviceId: string; 
+  targetState: string; 
+  fromState: string; 
+  toState: string; 
+  status: LogStatus; 
+  suppressedByRuleId: string; 
+  reason: string; 
+} 
+ 
+/** E8 设备变化（仅 APPLY 产生）。 */ 
+export interface DeviceChange { 
+  deviceId: string; 
+  fromState: string; 
+  toState: string; 
+  ruleId: string; 
+  seq: number; 
+} 
+ 
+/** E9 单次评估的完整留档。 */ 
+export interface ExecutionRecord { 
+  id: string; 
+  timestamp: number; 
+  sceneId: string; 
+  snapshot: EnvironmentSnapshot; 
+  matchedRuleIds: string[]; 
+  conditionTraces: ConditionTrace[]; 
+  entries: LogEntry[]; 
+  deviceChanges: DeviceChange[]; 
+  executionOrder: number[]; 
+  conflictCount: number; 
+} 
+ 
+/** E10 应用全局状态（唯一权威状态 SSOT）。 */ 
+export interface AppState { 
+  schemaVersion: number; 
+  devices: DeviceStateMap; 
+  environment: EnvironmentSnapshot; 
+  rules: Rule[]; 
+  records: ExecutionRecord[]; 
+  activeSceneId: string; 
+  lastUpdatedAt: number; 
+} 
+ 
+/** E11 引擎入参。now / recordId 由调用方注入，引擎不取时间、不取随机数。 */ 
+export interface EvaluateInput { 
+  snapshot: EnvironmentSnapshot; 
+  rules: Rule[]; 
+  devices: DeviceStateMap; 
+  sceneId: string; 
+  now: number; 
+  recordId: string; 
+} 
+ 
+/** E11 引擎出参。 */ 
+export interface EvaluationResult { 
+  record: ExecutionRecord; 
+  nextDevices: DeviceStateMap; 
+  matchedRuleIds: string[]; 
+  rejected: boolean; 
+} 
+ 
+/** 内部 7.4：动作候选。seq 仅由 RuleEngine.sortCandidates 赋值。 */ 
+export interface ActionCandidate { 
+  ruleId: string; 
+  ruleName: string; 
+  priority: number; 
+  actionIndex: number; 
+  deviceId: string; 
+  targetState: string; 
+  seq: number; 
+} 
+ 
+/** 5.2 规则校验结果。 */ 
+export interface ValidationResult { 
+  valid: boolean; 
+  errors: string[]; 
+} 
+ 
+export interface DeviceSpec { 
+  id: string; 
+  label: string; 
+  states: string[]; 
+  defaultState: string; 
+} 
+ 
+export interface EnvSpec { 
+  id: string; 
+  label: string; 
+  unit: string; 
+  min: number; 
+  max: number; 
+  /** 滑杆拖动吸附步长（PRD 7.2：温度/湿度 1，照度 50） */ 
+  step: number; 
+  defaultValue: number; 
+} 
+ 
+export interface PresetScene { 
+  id: string; 
+  name: string; 
+  description: string; 
+  snapshot: EnvironmentSnapshot; 
+} 
+ 
+export type DeviceCatalog = Record&lt;string, DeviceSpec&gt;; 
+export type EnvCatalog = Record&lt;string, EnvSpec&gt;; 
+ 
+// ======================== 常量 ======================== 
+ 
+export const SCHEMA_VERSION: number = 1; 
+export const MAX_RECORDS: number = 200; 
+export const STORAGE_NAME: string = &#39;dormlink_state&#39;; 
+export const STORAGE_KEY: string = &#39;app_state&#39;; 
+export const STORAGE_BACKUP_KEY: string = &#39;app_state_backup&#39;; 
+export const STORAGE_ERROR_KEY: string = &#39;last_restore_error&#39;; 
+export const CONFLICT_STRATEGY: string = &#39;PRIORITY_FIRST&#39;; 
+ 
+export const DEVICE_IDS: string[] = [&#39;light&#39;, &#39;fan&#39;, &#39;ac&#39;, &#39;curtain&#39;]; 
+export const ENV_FIELDS: string[] = [&#39;temperature&#39;, &#39;humidity&#39;, &#39;illuminance&#39;]; 
+export const COMPARE_OP_LIST: string[] = [&#39;GT&#39;, &#39;GTE&#39;, &#39;LT&#39;, &#39;LTE&#39;, &#39;EQ&#39;]; 
+export const SCENE_IDS: string[] = [&#39;A&#39;, &#39;B&#39;, &#39;C&#39;, &#39;CUSTOM&#39;]; 
+export const RULE_LOGIC_AND: string = &#39;AND&#39;; 
+ 
+/** 
+ * ArkTS 的 arkts-no-untyped-obj-literals 不接受非空 Record 对象字面量， 
+ * 因此目录类常量统一用「空 Record + 显式逐键赋值」的工厂构造。 
+ */ 
+function buildCompareOpSymbol(): Record&lt;string, string&gt; { 
+  const out: Record&lt;string, string&gt; = {}; 
+  out[&#39;GT&#39;] = &#39;&gt;&#39;; 
+  out[&#39;GTE&#39;] = &#39;&gt;=&#39;; 
+  out[&#39;LT&#39;] = &#39;&lt;&#39;; 
+  out[&#39;LTE&#39;] = &#39;&lt;=&#39;; 
+  out[&#39;EQ&#39;] = &#39;==&#39;; 
+  return out; 
+} 
+ 
+function buildDeviceCatalog(): DeviceCatalog { 
+  const out: DeviceCatalog = {}; 
+  const light: DeviceSpec = { id: &#39;light&#39;, label: &#39;灯光&#39;, states: [&#39;OFF&#39;, &#39;ON&#39;, &#39;DIM&#39;], defaultState: &#39;OFF&#39; }; 
+  const fan: DeviceSpec = { id: &#39;fan&#39;, label: &#39;风扇&#39;, states: [&#39;OFF&#39;, &#39;LOW&#39;, &#39;HIGH&#39;], defaultState: &#39;OFF&#39; }; 
+  const ac: DeviceSpec = { id: &#39;ac&#39;, label: &#39;空调&#39;, states: [&#39;OFF&#39;, &#39;COOL&#39;, &#39;HEAT&#39;], defaultState: &#39;OFF&#39; }; 
+  const curtain: DeviceSpec = { 
+    id: &#39;curtain&#39;, label: &#39;窗帘&#39;, states: [&#39;CLOSED&#39;, &#39;HALF&#39;, &#39;OPEN&#39;], defaultState: &#39;CLOSED&#39; 
+  }; 
+  out[&#39;light&#39;] = light; 
+  out[&#39;fan&#39;] = fan; 
+  out[&#39;ac&#39;] = ac; 
+  out[&#39;curtain&#39;] = curtain; 
+  return out; 
+} 
+ 
+function buildEnvCatalog(): EnvCatalog { 
+  const out: EnvCatalog = {}; 
+  const temperature: EnvSpec = { 
+    id: &#39;temperature&#39;, label: &#39;温度&#39;, unit: &#39;℃&#39;, min: 0, max: 45, step: 1, defaultValue: 26 
+  }; 
+  const humidity: EnvSpec = { 
+    id: &#39;humidity&#39;, label: &#39;湿度&#39;, unit: &#39;%RH&#39;, min: 10, max: 95, step: 1, defaultValue: 55 
+  }; 
+  const illuminance: EnvSpec = { 
+    id: &#39;illuminance&#39;, label: &#39;照度&#39;, unit: &#39;lx&#39;, min: 0, max: 2000, step: 50, defaultValue: 300 
+  }; 
+  out[&#39;temperature&#39;] = temperature; 
+  out[&#39;humidity&#39;] = humidity; 
+  out[&#39;illuminance&#39;] = illuminance; 
+  return out; 
+} 
+ 
+function buildDefaultDevices(): DeviceStateMap { 
+  const out: DeviceStateMap = {}; 
+  out[&#39;light&#39;] = &#39;OFF&#39;; 
+  out[&#39;fan&#39;] = &#39;OFF&#39;; 
+  out[&#39;ac&#39;] = &#39;OFF&#39;; 
+  out[&#39;curtain&#39;] = &#39;CLOSED&#39;; 
+  return out; 
+} 
+ 
+/** 运算符常量与展示符号。 */ 
+export const COMPARE_OP_SYMBOL: Record&lt;string, string&gt; = buildCompareOpSymbol(); 
+ 
+export const DEVICE_CATALOG: DeviceCatalog = buildDeviceCatalog(); 
+ 
+/** clamp 边界：temperature 0-45、humidity 10-95、illuminance 0-2000。 */ 
+export const ENV_CATALOG: EnvCatalog = buildEnvCatalog(); 
+ 
+// ======================== 判定与纯工具函数 ======================== 
+ 
+/** 有限数判定：NaN 自比较为假；无穷大做减法得到 NaN，有限数相减恒为 0。 */ 
+export function isFiniteNumber(value: number): boolean { 
+  return value === value &amp;&amp; (value - value) === 0; 
+} 
+ 
+export function isValidDeviceId(deviceId: string): boolean { 
+  return DEVICE_IDS.indexOf(deviceId) &gt;= 0; 
+} 
+ 
+export function isValidDeviceState(deviceId: string, state: string): boolean { 
+  if (!isValidDeviceId(deviceId)) { 
+    return false; 
+  } 
+  return DEVICE_CATALOG[deviceId].states.indexOf(state) &gt;= 0; 
+} 
+ 
+export function isValidEnvField(field: string): boolean { 
+  return ENV_FIELDS.indexOf(field) &gt;= 0; 
+} 
+ 
+export function isValidCompareOp(op: string): boolean { 
+  return COMPARE_OP_LIST.indexOf(op) &gt;= 0; 
+} 
+ 
+/** 按字段读取环境值；非法字段返回 0，由调用方先做字段校验。 */ 
+export function readEnvValue(snapshot: EnvironmentSnapshot, field: string): number { 
+  if (field === &#39;temperature&#39;) { 
+    return snapshot.temperature; 
+  } 
+  if (field === &#39;humidity&#39;) { 
+    return snapshot.humidity; 
+  } 
+  if (field === &#39;illuminance&#39;) { 
+    return snapshot.illuminance; 
+  } 
+  return 0; 
+} 
+ 
+/** 环境值钳制：非有限值回落默认值（EX-01 的 Mock 路径），越界按 7.2 区间截断。 */ 
+export function clampValue(field: string, value: number): number { 
+  if (!isValidEnvField(field)) { 
+    return value; 
+  } 
+  const spec: EnvSpec = ENV_CATALOG[field]; 
+  if (!isFiniteNumber(value)) { 
+    return spec.defaultValue; 
+  } 
+  if (value &lt; spec.min) { 
+    return spec.min; 
+  } 
+  if (value &gt; spec.max) { 
+    return spec.max; 
+  } 
+  return value; 
+} 
+ 
+/** 引擎入口校验：三项必须有限且落在各自量程内。 */ 
+export function isValidEnvironment(snapshot: EnvironmentSnapshot): boolean { 
+  if (!isFiniteNumber(snapshot.temperature) || 
+      !isFiniteNumber(snapshot.humidity) || 
+      !isFiniteNumber(snapshot.illuminance)) { 
+    return false; 
+  } 
+  const t: EnvSpec = ENV_CATALOG[&#39;temperature&#39;]; 
+  const h: EnvSpec = ENV_CATALOG[&#39;humidity&#39;]; 
+  const l: EnvSpec = ENV_CATALOG[&#39;illuminance&#39;]; 
+  return snapshot.temperature &gt;= t.min &amp;&amp; snapshot.temperature &lt;= t.max &amp;&amp; 
+         snapshot.humidity &gt;= h.min &amp;&amp; snapshot.humidity &lt;= h.max &amp;&amp; 
+         snapshot.illuminance &gt;= l.min &amp;&amp; snapshot.illuminance &lt;= l.max; 
+} 
+ 
+/** 
+ * 规则字段白名单校验，返回错误列表。 
+ * 同时被 RuleEngine.validateRule（新增/编辑规则）与 sanitizeAppState（恢复规则）复用， 
+ * 避免引擎与模型层出现两份不一致的校验实现。 
+ */ 
+export function validateRuleFields(rule: Rule): string[] { 
+  const errors: string[] = []; 
+  if (rule.id.length === 0) { 
+    errors.push(&#39;规则 id 不能为空&#39;); 
+  } 
+  if (rule.name.length === 0) { 
+    errors.push(&#39;规则名称不能为空&#39;); 
+  } 
+  if (typeof rule.enabled !== &#39;boolean&#39;) { 
+    errors.push(&#39;enabled 必须为布尔值&#39;); 
+  } 
+  // PRD 冻结契约：priority 合法区间 1–100（越界非法）。 
+  if (!isFiniteNumber(rule.priority) || rule.priority &lt; 1 || rule.priority &gt; 100) { 
+    errors.push(&#39;priority 必须为 1-100 的有限数&#39;); 
+  } 
+  if (rule.logic !== RULE_LOGIC_AND) { 
+    errors.push(&#39;logic 仅支持 AND&#39;); 
+  } 
+  if (rule.conditions.length === 0) { 
+    errors.push(&#39;至少需要一个条件&#39;); 
+  } 
+  for (let i = 0; i &lt; rule.conditions.length; i++) { 
+    const c: Condition = rule.conditions[i]; 
+    if (!isValidEnvField(c.field)) { 
+      errors.push(&#39;条件字段非法&#39;); 
+      continue; 
+    } 
+    if (!isValidCompareOp(c.op)) { 
+      errors.push(&#39;比较运算符非法&#39;); 
+    } 
+    if (!isFiniteNumber(c.threshold)) { 
+      errors.push(&#39;阈值必须为有限数&#39;); 
+    } else { 
+      const spec: EnvSpec = ENV_CATALOG[c.field]; 
+      if (c.threshold &lt; spec.min || c.threshold &gt; spec.max) { 
+        errors.push(&#39;阈值超出环境量程&#39;); 
+      } 
+    } 
+  } 
+  if (rule.actions.length === 0) { 
+    errors.push(&#39;至少需要一个动作&#39;); 
+  } 
+  const seenDevices: Record&lt;string, boolean&gt; = {}; 
+  for (let i = 0; i &lt; rule.actions.length; i++) { 
+    const a: RuleAction = rule.actions[i]; 
+    if (!isValidDeviceState(a.deviceId, a.targetState)) { 
+      errors.push(&#39;动作设备或目标状态非法&#39;); 
+    } 
+    if (seenDevices[a.deviceId] === true) { 
+      errors.push(&#39;同一规则内同一设备存在重复动作&#39;); 
+    } 
+    seenDevices[a.deviceId] = true; 
+  } 
+  if (!isFiniteNumber(rule.createdAt) || !isFiniteNumber(rule.updatedAt)) { 
+    errors.push(&#39;规则时间戳必须为有限数&#39;); 
+  } 
+  return errors; 
+} 
+ 
+// ======================== 深拷贝工具（保证纯函数不改入参） ======================== 
+ 
+export function cloneDevices(src: DeviceStateMap): DeviceStateMap { 
+  const out: DeviceStateMap = {}; 
+  const keys: string[] = Object.keys(src); 
+  for (let i = 0; i &lt; keys.length; i++) { 
+    out[keys[i]] = src[keys[i]]; 
+  } 
+  return out; 
+} 
+ 
+export function cloneEnvironment(src: EnvironmentSnapshot): EnvironmentSnapshot { 
+  const out: EnvironmentSnapshot = { 
+    temperature: src.temperature, 
+    humidity: src.humidity, 
+    illuminance: src.illuminance, 
+    updatedAt: src.updatedAt 
+  }; 
+  return out; 
+} 
+ 
+export function cloneCondition(src: Condition): Condition { 
+  const out: Condition = { field: src.field, op: src.op, threshold: src.threshold }; 
+  return out; 
+} 
+ 
+export function cloneRuleAction(src: RuleAction): RuleAction { 
+  const out: RuleAction = { deviceId: src.deviceId, targetState: src.targetState }; 
+  return out; 
+} 
+ 
+export function cloneRule(src: Rule): Rule { 
+  const conditions: Condition[] = []; 
+  for (let i = 0; i &lt; src.conditions.length; i++) { 
+    conditions.push(cloneCondition(src.conditions[i])); 
+  } 
+  const actions: RuleAction[] = []; 
+  for (let i = 0; i &lt; src.actions.length; i++) { 
+    actions.push(cloneRuleAction(src.actions[i])); 
+  } 
+  const out: Rule = { 
+    id: src.id, 
+    name: src.name, 
+    enabled: src.enabled, 
+    priority: src.priority, 
+    logic: src.logic, 
+    conditions: conditions, 
+    actions: actions, 
+    createdAt: src.createdAt, 
+    updatedAt: src.updatedAt 
+  }; 
+  return out; 
+} 
+ 
+export function cloneRules(src: Rule[]): Rule[] { 
+  const out: Rule[] = []; 
+  for (let i = 0; i &lt; src.length; i++) { 
+    out.push(cloneRule(src[i])); 
+  } 
+  return out; 
+} 
+ 
+export function cloneConditionTrace(src: ConditionTrace): ConditionTrace { 
+  const out: ConditionTrace = { 
+    ruleId: src.ruleId, 
+    field: src.field, 
+    op: src.op, 
+    threshold: src.threshold, 
+    actual: src.actual, 
+    passed: src.passed 
+  }; 
+  return out; 
+} 
+ 
+export function cloneLogEntry(src: LogEntry): LogEntry { 
+  const out: LogEntry = { 
+    seq: src.seq, 
+    ruleId: src.ruleId, 
+    ruleName: src.ruleName, 
+    priority: src.priority, 
+    actionIndex: src.actionIndex, 
+    deviceId: src.deviceId, 
+    targetState: src.targetState, 
+    fromState: src.fromState, 
+    toState: src.toState, 
+    status: src.status, 
+    suppressedByRuleId: src.suppressedByRuleId, 
+    reason: src.reason 
+  }; 
+  return out; 
+} 
+ 
+export function cloneDeviceChange(src: DeviceChange): DeviceChange { 
+  const out: DeviceChange = { 
+    deviceId: src.deviceId, 
+    fromState: src.fromState, 
+    toState: src.toState, 
+    ruleId: src.ruleId, 
+    seq: src.seq 
+  }; 
+  return out; 
+} 
+ 
+export function cloneExecutionRecord(src: ExecutionRecord): ExecutionRecord { 
+  const matchedRuleIds: string[] = []; 
+  for (let i = 0; i &lt; src.matchedRuleIds.length; i++) { 
+    matchedRuleIds.push(src.matchedRuleIds[i]); 
+  } 
+  const conditionTraces: ConditionTrace[] = []; 
+  for (let i = 0; i &lt; src.conditionTraces.length; i++) { 
+    conditionTraces.push(cloneConditionTrace(src.conditionTraces[i])); 
+  } 
+  const entries: LogEntry[] = []; 
+  for (let i = 0; i &lt; src.entries.length; i++) { 
+    entries.push(cloneLogEntry(src.entries[i])); 
+  } 
+  const deviceChanges: DeviceChange[] = []; 
+  for (let i = 0; i &lt; src.deviceChanges.length; i++) { 
+    deviceChanges.push(cloneDeviceChange(src.deviceChanges[i])); 
+  } 
+  const executionOrder: number[] = []; 
+  for (let i = 0; i &lt; src.executionOrder.length; i++) { 
+    executionOrder.push(src.executionOrder[i]); 
+  } 
+  const out: ExecutionRecord = { 
+    id: src.id, 
+    timestamp: src.timestamp, 
+    sceneId: src.sceneId, 
+    snapshot: cloneEnvironment(src.snapshot), 
+    matchedRuleIds: matchedRuleIds, 
+    conditionTraces: conditionTraces, 
+    entries: entries, 
+    deviceChanges: deviceChanges, 
+    executionOrder: executionOrder, 
+    conflictCount: src.conflictCount 
+  }; 
+  return out; 
+} 
+ 
+/** records 上限 200 条 FIFO：保留最新的 200 条。 */ 
+export function capRecords(src: ExecutionRecord[]): ExecutionRecord[] { 
+  const out: ExecutionRecord[] = []; 
+  const start: number = src.length &gt; MAX_RECORDS ? src.length - MAX_RECORDS : 0; 
+  for (let i = start; i &lt; src.length; i++) { 
+    out.push(cloneExecutionRecord(src[i])); 
+  } 
+  return out; 
+} 
+ 
+export function cloneAppState(src: AppState): AppState { 
+  const out: AppState = { 
+    schemaVersion: src.schemaVersion, 
+    devices: cloneDevices(src.devices), 
+    environment: cloneEnvironment(src.environment), 
+    rules: cloneRules(src.rules), 
+    records: capRecords(src.records), 
+    activeSceneId: src.activeSceneId, 
+    lastUpdatedAt: src.lastUpdatedAt 
+  }; 
+  return out; 
+} 
+ 
+/** 生成全新的默认状态深拷贝，避免任何调用方改动 DEFAULT_STATE 常量。 */ 
+export function createDefaultState(): AppState { 
+  return cloneAppState(DEFAULT_STATE); 
+} 
+ 
+export function cloneEvaluationResult(src: EvaluationResult): EvaluationResult { 
+  const matchedRuleIds: string[] = []; 
+  for (let i = 0; i &lt; src.matchedRuleIds.length; i++) { 
+    matchedRuleIds.push(src.matchedRuleIds[i]); 
+  } 
+  const out: EvaluationResult = { 
+    record: cloneExecutionRecord(src.record), 
+    nextDevices: cloneDevices(src.nextDevices), 
+    matchedRuleIds: matchedRuleIds, 
+    rejected: src.rejected 
+  }; 
+  return out; 
+} 
+ 
+/** 空记录：用于非法快照被拒时的返回值与 ViewModel 的初始 lastResult。 */ 
+export function createEmptyRecord(sceneId: string, now: number, recordId: string, 
+                                  snapshot: EnvironmentSnapshot): ExecutionRecord { 
+  const out: ExecutionRecord = { 
+    id: recordId, 
+    timestamp: now, 
+    sceneId: sceneId, 
+    snapshot: cloneEnvironment(snapshot), 
+    matchedRuleIds: [], 
+    conditionTraces: [], 
+    entries: [], 
+    deviceChanges: [], 
+    executionOrder: [], 
+    conflictCount: 0 
+  }; 
+  return out; 
+} 
+ 
+export function createEmptyResult(): EvaluationResult { 
+  const out: EvaluationResult = { 
+    record: createEmptyRecord(&#39;A&#39;, 0, &#39;&#39;, DEFAULT_ENVIRONMENT), 
+    nextDevices: cloneDevices(DEFAULT_DEVICES), 
+    matchedRuleIds: [], 
+    rejected: false 
+  }; 
+  return out; 
+} 
+ 
+// ======================== 预置数据与默认态 ======================== 
+ 
+export const DEFAULT_DEVICES: DeviceStateMap = buildDefaultDevices(); 
+ 
+/** Q5/Q6：时间戳常量统一置 0，由 ViewModel 首次启动用注入 clock 填充。 */ 
+export const DEFAULT_ENVIRONMENT: EnvironmentSnapshot = { 
+  temperature: 26, 
+  humidity: 55, 
+  illuminance: 300, 
+  updatedAt: 0 
+}; 
+ 
+/** 5 条预置规则：动作顺序即 actionIndex 顺序，逐字对应冻结契约。 */ 
+export const DEFAULT_RULES: Rule[] = [ 
+  { 
+    id: &#39;R1&#39;, 
+    name: &#39;夜间补光&#39;, 
+    enabled: true, 
+    priority: 30, 
+    logic: &#39;AND&#39;, 
+    conditions: [ 
+      { field: &#39;illuminance&#39;, op: &#39;LT&#39;, threshold: 200 } 
+    ], 
+    actions: [ 
+      { deviceId: &#39;light&#39;, targetState: &#39;DIM&#39; } 
+    ], 
+    createdAt: 0, 
+    updatedAt: 0 
+  }, 
+  { 
+    id: &#39;R2&#39;, 
+    name: &#39;高温制冷&#39;, 
+    enabled: true, 
+    priority: 60, 
+    logic: &#39;AND&#39;, 
+    conditions: [ 
+      { field: &#39;temperature&#39;, op: &#39;GTE&#39;, threshold: 30 } 
+    ], 
+    actions: [ 
+      { deviceId: &#39;ac&#39;, targetState: &#39;COOL&#39; }, 
+      { deviceId: &#39;fan&#39;, targetState: &#39;LOW&#39; } 
+    ], 
+    createdAt: 0, 
+    updatedAt: 0 
+  }, 
+  { 
+    id: &#39;R3&#39;, 
+    name: &#39;高温高湿强排&#39;, 
+    enabled: true, 
+    priority: 80, 
+    logic: &#39;AND&#39;, 
+    conditions: [ 
+      { field: &#39;temperature&#39;, op: &#39;GTE&#39;, threshold: 28 }, 
+      { field: &#39;humidity&#39;, op: &#39;GTE&#39;, threshold: 70 } 
+    ], 
+    actions: [ 
+      { deviceId: &#39;ac&#39;, targetState: &#39;COOL&#39; }, 
+      { deviceId: &#39;fan&#39;, targetState: &#39;HIGH&#39; }, 
+      { deviceId: &#39;curtain&#39;, targetState: &#39;HALF&#39; } 
+    ], 
+    createdAt: 0, 
+    updatedAt: 0 
+  }, 
+  { 
+    id: &#39;R4&#39;, 
+    name: &#39;低温暗夜取暖&#39;, 
+    enabled: true, 
+    priority: 50, 
+    logic: &#39;AND&#39;, 
+    conditions: [ 
+      { field: &#39;temperature&#39;, op: &#39;LTE&#39;, threshold: 20 }, 
+      { field: &#39;illuminance&#39;, op: &#39;LT&#39;, threshold: 500 } 
+    ], 
+    actions: [ 
+      { deviceId: &#39;ac&#39;, targetState: &#39;HEAT&#39; }, 
+      { deviceId: &#39;light&#39;, targetState: &#39;ON&#39; }, 
+      { deviceId: &#39;curtain&#39;, targetState: &#39;CLOSED&#39; } 
+    ], 
+    createdAt: 0, 
+    updatedAt: 0 
+  }, 
+  { 
+    id: &#39;R5&#39;, 
+    name: &#39;日间采光节能&#39;, 
+    enabled: true, 
+    priority: 40, 
+    logic: &#39;AND&#39;, 
+    conditions: [ 
+      { field: &#39;illuminance&#39;, op: &#39;GTE&#39;, threshold: 1000 } 
+    ], 
+    actions: [ 
+      { deviceId: &#39;light&#39;, targetState: &#39;OFF&#39; }, 
+      { deviceId: &#39;curtain&#39;, targetState: &#39;OPEN&#39; } 
+    ], 
+    createdAt: 0, 
+    updatedAt: 0 
+  } 
+]; 
+ 
+/** 3 组预置场景。 */ 
+export const PRESET_SCENES: PresetScene[] = [ 
+  { 
+    id: &#39;A&#39;, 
+    name: &#39;酷暑高湿夜&#39;, 
+    description: &#39;32℃ / 78%RH / 120lx，命中 R3、R2、R1 并产生 2 处冲突&#39;, 
+    snapshot: { temperature: 32, humidity: 78, illuminance: 120, updatedAt: 0 } 
+  }, 
+  { 
+    id: &#39;B&#39;, 
+    name: &#39;低温暗夜&#39;, 
+    description: &#39;18℃ / 60%RH / 100lx，命中 R4、R1 并产生 1 处冲突&#39;, 
+    snapshot: { temperature: 18, humidity: 60, illuminance: 100, updatedAt: 0 } 
+  }, 
+  { 
+    id: &#39;C&#39;, 
+    name: &#39;清朗日间&#39;, 
+    description: &#39;24℃ / 50%RH / 1200lx，仅命中 R5，无冲突&#39;, 
+    snapshot: { temperature: 24, humidity: 50, illuminance: 1200, updatedAt: 0 } 
+  } 
+]; 
+ 
+export const DEFAULT_STATE: AppState = { 
+  schemaVersion: SCHEMA_VERSION, 
+  devices: cloneDevices(DEFAULT_DEVICES), 
+  environment: cloneEnvironment(DEFAULT_ENVIRONMENT), 
+  rules: cloneRules(DEFAULT_RULES), 
+  records: [], 
+  activeSceneId: &#39;A&#39;, 
+  lastUpdatedAt: 0 
+}; 
+ 
+// ======================== JSON.parse 白名单反序列化 ======================== 
+ 
+type RawObject = Record&lt;string, Object&gt;; 
+ 
+function asRawObject(value: Object | undefined): RawObject | null { 
+  if (value === undefined || value === null) { 
+    return null; 
+  } 
+  if (Array.isArray(value) || typeof value !== &#39;object&#39;) { 
+    return null; 
+  } 
+  return value as RawObject; 
+} 
+ 
+function asRawArray(value: Object | undefined): Object[] | null { 
+  if (value === undefined || value === null || !Array.isArray(value)) { 
+    return null; 
+  } 
+  return value as Object[]; 
+} 
+ 
+function readNumber(root: RawObject, key: string, fallback: number): number { 
+  const v: Object | undefined = root[key]; 
+  if (v === undefined || typeof v !== &#39;number&#39;) { 
+    return fallback; 
+  } 
+  const n: number = v as number; 
+  return isFiniteNumber(n) ? n : fallback; 
+} 
+ 
+function readString(root: RawObject, key: string, fallback: string): string { 
+  const v: Object | undefined = root[key]; 
+  if (v === undefined || typeof v !== &#39;string&#39;) { 
+    return fallback; 
+  } 
+  return v as string; 
+} 
+ 
+function readBoolean(root: RawObject, key: string, fallback: boolean): boolean { 
+  const v: Object | undefined = root[key]; 
+  if (v === undefined || typeof v !== &#39;boolean&#39;) { 
+    return fallback; 
+  } 
+  return v as boolean; 
+} 
+ 
+function readStringArray(value: Object | undefined): string[] | null { 
+  const arr: Object[] | null = asRawArray(value); 
+  if (arr === null) { 
+    return null; 
+  } 
+  const out: string[] = []; 
+  for (let i = 0; i &lt; arr.length; i++) { 
+    if (typeof arr[i] !== &#39;string&#39;) { 
+      return null; 
+    } 
+    out.push(arr[i] as string); 
+  } 
+  return out; 
+} 
+ 
+function readNumberArray(value: Object | undefined): number[] | null { 
+  const arr: Object[] | null = asRawArray(value); 
+  if (arr === null) { 
+    return null; 
+  } 
+  const out: number[] = []; 
+  for (let i = 0; i &lt; arr.length; i++) { 
+    if (typeof arr[i] !== &#39;number&#39;) { 
+      return null; 
+    } 
+    out.push(arr[i] as number); 
+  } 
+  return out; 
+} 
+ 
+function readEnvironment(root: RawObject): EnvironmentSnapshot | null { 
+  const out: EnvironmentSnapshot = { 
+    temperature: readNumber(root, &#39;temperature&#39;, -1), 
+    humidity: readNumber(root, &#39;humidity&#39;, -1), 
+    illuminance: readNumber(root, &#39;illuminance&#39;, -1), 
+    updatedAt: readNumber(root, &#39;updatedAt&#39;, 0) 
+  }; 
+  return isValidEnvironment(out) ? out : null; 
+} 
+ 
+function readTrace(item: Object): ConditionTrace { 
+  const r: RawObject | null = asRawObject(item); 
+  if (r === null) { 
+    const empty: ConditionTrace = { 
+      ruleId: &#39;&#39;, field: &#39;&#39;, op: &#39;&#39;, threshold: 0, actual: 0, passed: false 
+    }; 
+    return empty; 
+  } 
+  const out: ConditionTrace = { 
+    ruleId: readString(r, &#39;ruleId&#39;, &#39;&#39;), 
+    field: readString(r, &#39;field&#39;, &#39;&#39;), 
+    op: readString(r, &#39;op&#39;, &#39;&#39;), 
+    threshold: readNumber(r, &#39;threshold&#39;, 0), 
+    actual: readNumber(r, &#39;actual&#39;, 0), 
+    passed: readBoolean(r, &#39;passed&#39;, false) 
+  }; 
+  return out; 
+} 
+ 
+function readLogEntry(item: Object): LogEntry { 
+  const r: RawObject | null = asRawObject(item); 
+  if (r === null) { 
+    const empty: LogEntry = { 
+      seq: 0, ruleId: &#39;&#39;, ruleName: &#39;&#39;, priority: 0, actionIndex: 0, 
+      deviceId: &#39;&#39;, targetState: &#39;&#39;, fromState: &#39;&#39;, toState: &#39;&#39;, 
+      status: &#39;NO_CHANGE&#39;, suppressedByRuleId: &#39;&#39;, reason: &#39;&#39; 
+    }; 
+    return empty; 
+  } 
+  let status: LogStatus = &#39;NO_CHANGE&#39;; 
+  const statusText: string = readString(r, &#39;status&#39;, &#39;NO_CHANGE&#39;); 
+  if (statusText === &#39;APPLY&#39;) { 
+    status = &#39;APPLY&#39;; 
+  } else if (statusText === &#39;SUPPRESSED&#39;) { 
+    status = &#39;SUPPRESSED&#39;; 
+  } 
+  const out: LogEntry = { 
+    seq: readNumber(r, &#39;seq&#39;, 0), 
+    ruleId: readString(r, &#39;ruleId&#39;, &#39;&#39;), 
+    ruleName: readString(r, &#39;ruleName&#39;, &#39;&#39;), 
+    priority: readNumber(r, &#39;priority&#39;, 0), 
+    actionIndex: readNumber(r, &#39;actionIndex&#39;, 0), 
+    deviceId: readString(r, &#39;deviceId&#39;, &#39;&#39;), 
+    targetState: readString(r, &#39;targetState&#39;, &#39;&#39;), 
+    fromState: readString(r, &#39;fromState&#39;, &#39;&#39;), 
+    toState: readString(r, &#39;toState&#39;, &#39;&#39;), 
+    status: status, 
+    suppressedByRuleId: readString(r, &#39;suppressedByRuleId&#39;, &#39;&#39;), 
+    reason: readString(r, &#39;reason&#39;, &#39;&#39;) 
+  }; 
+  return out; 
+} 
+ 
+function readDeviceChange(item: Object): DeviceChange { 
+  const r: RawObject | null = asRawObject(item); 
+  if (r === null) { 
+    const empty: DeviceChange = { deviceId: &#39;&#39;, fromState: &#39;&#39;, toState: &#39;&#39;, ruleId: &#39;&#39;, seq: 0 }; 
+    return empty; 
+  } 
+  const out: DeviceChange = { 
+    deviceId: readString(r, &#39;deviceId&#39;, &#39;&#39;), 
+    fromState: readString(r, &#39;fromState&#39;, &#39;&#39;), 
+    toState: readString(r, &#39;toState&#39;, &#39;&#39;), 
+    ruleId: readString(r, &#39;ruleId&#39;, &#39;&#39;), 
+    seq: readNumber(r, &#39;seq&#39;, 0) 
+  }; 
+  return out; 
+} 
+ 
+function readExecutionRecord(item: Object): ExecutionRecord | null { 
+  const r: RawObject | null = asRawObject(item); 
+  if (r === null) { 
+    return null; 
+  } 
+  const id: string = readString(r, &#39;id&#39;, &#39;&#39;); 
+  const timestamp: number = readNumber(r, &#39;timestamp&#39;, -1); 
+  const sceneId: string = readString(r, &#39;sceneId&#39;, &#39;&#39;); 
+  const conflictCount: number = readNumber(r, &#39;conflictCount&#39;, -1); 
+  if (id.length === 0 || timestamp &lt; 0 || sceneId.length === 0 || conflictCount &lt; 0) { 
+    return null; 
+  } 
+  const snapshotRaw: RawObject | null = asRawObject(r[&#39;snapshot&#39;]); 
+  if (snapshotRaw === null) { 
+    return null; 
+  } 
+  const snapshot: EnvironmentSnapshot | null = readEnvironment(snapshotRaw); 
+  if (snapshot === null) { 
+    return null; 
+  } 
+  const matchedRuleIds: string[] | null = readStringArray(r[&#39;matchedRuleIds&#39;]); 
+  const executionOrder: number[] | null = readNumberArray(r[&#39;executionOrder&#39;]); 
+  const tracesRaw: Object[] | null = asRawArray(r[&#39;conditionTraces&#39;]); 
+  const entriesRaw: Object[] | null = asRawArray(r[&#39;entries&#39;]); 
+  const changesRaw: Object[] | null = asRawArray(r[&#39;deviceChanges&#39;]); 
+  if (matchedRuleIds === null || executionOrder === null || 
+      tracesRaw === null || entriesRaw === null || changesRaw === null) { 
+    return null; 
+  } 
+  const conditionTraces: ConditionTrace[] = []; 
+  for (let i = 0; i &lt; tracesRaw.length; i++) { 
+    conditionTraces.push(readTrace(tracesRaw[i])); 
+  } 
+  const entries: LogEntry[] = []; 
+  for (let i = 0; i &lt; entriesRaw.length; i++) { 
+    entries.push(readLogEntry(entriesRaw[i])); 
+  } 
+  const deviceChanges: DeviceChange[] = []; 
+  for (let i = 0; i &lt; changesRaw.length; i++) { 
+    deviceChanges.push(readDeviceChange(changesRaw[i])); 
+  } 
+  const out: ExecutionRecord = { 
+    id: id, 
+    timestamp: timestamp, 
+    sceneId: sceneId, 
+    snapshot: snapshot, 
+    matchedRuleIds: matchedRuleIds, 
+    conditionTraces: conditionTraces, 
+    entries: entries, 
+    deviceChanges: deviceChanges, 
+    executionOrder: executionOrder, 
+    conflictCount: conflictCount 
+  }; 
+  return out; 
+} 
+ 
+function readRule(item: Object): Rule | null { 
+  const r: RawObject | null = asRawObject(item); 
+  if (r === null) { 
+    return null; 
+  } 
+  const id: string = readString(r, &#39;id&#39;, &#39;&#39;); 
+  const name: string = readString(r, &#39;name&#39;, &#39;&#39;); 
+  const enabled: boolean = readBoolean(r, &#39;enabled&#39;, false); 
+  const priority: number = readNumber(r, &#39;priority&#39;, -1); 
+  const logic: string = readString(r, &#39;logic&#39;, &#39;&#39;); 
+  const createdAt: number = readNumber(r, &#39;createdAt&#39;, -1); 
+  const updatedAt: number = readNumber(r, &#39;updatedAt&#39;, -1); 
+  const condsRaw: Object[] | null = asRawArray(r[&#39;conditions&#39;]); 
+  const actsRaw: Object[] | null = asRawArray(r[&#39;actions&#39;]); 
+  if (priority &lt; 1 || priority &gt; 100 || createdAt &lt; 0 || updatedAt &lt; 0 || 
+      condsRaw === null || actsRaw === null) { 
+    return null; 
+  } 
+  const conditions: Condition[] = []; 
+  for (let i = 0; i &lt; condsRaw.length; i++) { 
+    const c: RawObject | null = asRawObject(condsRaw[i]); 
+    if (c === null) { 
+      return null; 
+    } 
+    const field: string = readString(c, &#39;field&#39;, &#39;&#39;); 
+    const op: string = readString(c, &#39;op&#39;, &#39;&#39;); 
+    const threshold: number = readNumber(c, &#39;threshold&#39;, -1); 
+    if (!isValidEnvField(field) || !isValidCompareOp(op) || !isFiniteNumber(threshold)) { 
+      return null; 
+    } 
+    const condition: Condition = { field: field as EnvField, op: op as CompareOp, threshold: threshold }; 
+    conditions.push(condition); 
+  } 
+  const actions: RuleAction[] = []; 
+  for (let i = 0; i &lt; actsRaw.length; i++) { 
+    const a: RawObject | null = asRawObject(actsRaw[i]); 
+    if (a === null) { 
+      return null; 
+    } 
+    const deviceId: string = readString(a, &#39;deviceId&#39;, &#39;&#39;); 
+    const targetState: string = readString(a, &#39;targetState&#39;, &#39;&#39;); 
+    if (!isValidDeviceState(deviceId, targetState)) { 
+      return null; 
+    } 
+    const action: RuleAction = { deviceId: deviceId, targetState: targetState }; 
+    actions.push(action); 
+  } 
+  const rule: Rule = { 
+    id: id, 
+    name: name, 
+    enabled: enabled, 
+    priority: priority, 
+    logic: logic, 
+    conditions: conditions, 
+    actions: actions, 
+    createdAt: createdAt, 
+    updatedAt: updatedAt 
+  }; 
+  return validateRuleFields(rule).length === 0 ? rule : null; 
+} 
+ 
+/** 
+ * JSON.parse 结果的白名单校验：逐字段重建 AppState，绝不直接 as AppState 信任。 
+ * 校验失败返回 null，由调用方回落 DEFAULT_STATE 深拷贝。 
+ */ 
+export function sanitizeAppState(raw: string): AppState | null { 
+  if (raw.length === 0) { 
+    return null; 
+  } 
+  let parsed: Object; 
+  try { 
+    parsed = JSON.parse(raw); 
+  } catch (err) { 
+    return null; 
+  } 
+  const root: RawObject | null = asRawObject(parsed); 
+  if (root === null) { 
+    return null; 
+  } 
+  if (readNumber(root, &#39;schemaVersion&#39;, -1) !== SCHEMA_VERSION) { 
+    return null; 
+  } 
+ 
+  const devicesRaw: RawObject | null = asRawObject(root[&#39;devices&#39;]); 
+  if (devicesRaw === null) { 
+    return null; 
+  } 
+  const devices: DeviceStateMap = {}; 
+  for (let i = 0; i &lt; DEVICE_IDS.length; i++) { 
+    const deviceId: string = DEVICE_IDS[i]; 
+    const state: string = readString(devicesRaw, deviceId, &#39;&#39;); 
+    if (!isValidDeviceState(deviceId, state)) { 
+      return null; 
+    } 
+    devices[deviceId] = state; 
+  } 
+ 
+  const envRaw: RawObject | null = asRawObject(root[&#39;environment&#39;]); 
+  if (envRaw === null) { 
+    return null; 
+  } 
+  const environment: EnvironmentSnapshot | null = readEnvironment(envRaw); 
+  if (environment === null) { 
+    return null; 
+  } 
+ 
+  const rulesRaw: Object[] | null = asRawArray(root[&#39;rules&#39;]); 
+  if (rulesRaw === null) { 
+    return null; 
+  } 
+  const rules: Rule[] = []; 
+  for (let i = 0; i &lt; rulesRaw.length; i++) { 
+    const rule: Rule | null = readRule(rulesRaw[i]); 
+    if (rule === null) { 
+      return null; 
+    } 
+    rules.push(rule); 
+  } 
+ 
+  const recordsRaw: Object[] | null = asRawArray(root[&#39;records&#39;]); 
+  if (recordsRaw === null) { 
+    return null; 
+  } 
+  const start: number = recordsRaw.length &gt; MAX_RECORDS ? recordsRaw.length - MAX_RECORDS : 0; 
+  const records: ExecutionRecord[] = []; 
+  for (let i = start; i &lt; recordsRaw.length; i++) { 
+    const record: ExecutionRecord | null = readExecutionRecord(recordsRaw[i]); 
+    if (record === null) { 
+      return null; 
+    } 
+    records.push(record); 
+  } 
+ 
+  const activeSceneId: string = readString(root, &#39;activeSceneId&#39;, &#39;&#39;); 
+  if (SCENE_IDS.indexOf(activeSceneId) &lt; 0) { 
+    return null; 
+  } 
+  const lastUpdatedAt: number = readNumber(root, &#39;lastUpdatedAt&#39;, -1); 
+  if (lastUpdatedAt &lt; 0) { 
+    return null; 
+  } 
+ 
+  const state: AppState = { 
+    schemaVersion: SCHEMA_VERSION, 
+    devices: devices, 
+    environment: environment, 
+    rules: rules, 
+    records: records, 
+    activeSceneId: activeSceneId, 
+    lastUpdatedAt: lastUpdatedAt 
+  }; 
+  return state; 
+} 
+
+              </pre>
+        </td>
+        </tr>
+        </table>
+        </pre>
+      </el-main>
+      <el-footer align="middle" class="footer">
+        Code coverage generated by <el-link href="https://github.com/SMAT-Lab/bjc" type="primary"
+          target="_blank">bjc</el-link> at {{date}}
+      </el-footer>
+    </el-container>
+  </div>
+</body>
+
+<script>
+  const App = {
+    data() {
+      return {"date":"Sun Nov 15 2026 00:48:43 GMT+0800 (China Standard Time)","file":{"version":"bjc v1.0.0","versionCode":10000,"path":"/Users/yushu/DevEcoStudioProjects/MyApplication/entry/src/main/ets/model/Models.ets","hash":"24a24162ceefe663554a36a86d1ce384f153651ef1244d89a08fd04769952ef0","lineCnt":1101,"count":0,"projectPath":"/Users/yushu/DevEcoStudioProjects/MyApplication","projectPathHash":"93e39033069ea2f96365e7da4625e765b3ebb7cf202b70bec278c65ceca96dae","functions":[{"name":"buildCompareOpSymbol","count":1,"regions":[{"startLoc":{"line":201,"col":1},"endLoc":{"line":209,"col":2},"count":1,"ignored":0},{"startLoc":{"line":202,"col":3},"endLoc":{"line":209,"col":2},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":0},{"name":"buildDeviceCatalog","count":1,"regions":[{"startLoc":{"line":211,"col":1},"endLoc":{"line":224,"col":2},"count":1,"ignored":0},{"startLoc":{"line":212,"col":3},"endLoc":{"line":224,"col":2},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":1},{"name":"buildEnvCatalog","count":1,"regions":[{"startLoc":{"line":226,"col":1},"endLoc":{"line":241,"col":2},"count":1,"ignored":0},{"startLoc":{"line":227,"col":3},"endLoc":{"line":241,"col":2},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":2},{"name":"buildDefaultDevices","count":1,"regions":[{"startLoc":{"line":243,"col":1},"endLoc":{"line":250,"col":2},"count":1,"ignored":0},{"startLoc":{"line":244,"col":3},"endLoc":{"line":250,"col":2},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":3},{"name":"isFiniteNumber","count":4058,"regions":[{"startLoc":{"line":263,"col":1},"endLoc":{"line":265,"col":2},"count":4058,"ignored":0},{"startLoc":{"line":264,"col":3},"endLoc":{"line":265,"col":2},"count":4058,"ignored":0}],"branches":[],"ignored":0,"index":4},{"name":"isValidDeviceId","count":125,"regions":[{"startLoc":{"line":267,"col":1},"endLoc":{"line":269,"col":2},"count":125,"ignored":0},{"startLoc":{"line":268,"col":3},"endLoc":{"line":269,"col":2},"count":125,"ignored":0}],"branches":[],"ignored":0,"index":5},{"name":"isValidDeviceState","count":125,"regions":[{"startLoc":{"line":271,"col":1},"endLoc":{"line":276,"col":2},"count":125,"ignored":0},{"startLoc":{"line":272,"col":35},"endLoc":{"line":274,"col":4},"count":1,"ignored":0},{"startLoc":{"line":275,"col":3},"endLoc":{"line":276,"col":2},"count":124,"ignored":0}],"branches":[{"startLoc":{"line":272,"col":7},"endLoc":{"line":272,"col":33},"trueCount":1,"falseCount":124,"group":[],"ignored":0}],"ignored":0,"index":6},{"name":"isValidEnvField","count":2876,"regions":[{"startLoc":{"line":278,"col":1},"endLoc":{"line":280,"col":2},"count":2876,"ignored":0},{"startLoc":{"line":279,"col":3},"endLoc":{"line":280,"col":2},"count":2876,"ignored":0}],"branches":[],"ignored":0,"index":7},{"name":"isValidCompareOp","count":2869,"regions":[{"startLoc":{"line":282,"col":1},"endLoc":{"line":284,"col":2},"count":2869,"ignored":0},{"startLoc":{"line":283,"col":3},"endLoc":{"line":284,"col":2},"count":2869,"ignored":0}],"branches":[],"ignored":0,"index":8},{"name":"readEnvValue","count":4304,"regions":[{"startLoc":{"line":287,"col":1},"endLoc":{"line":298,"col":2},"count":4304,"ignored":0},{"startLoc":{"line":288,"col":32},"endLoc":{"line":290,"col":4},"count":1932,"ignored":0},{"startLoc":{"line":291,"col":29},"endLoc":{"line":293,"col":4},"count":642,"ignored":0},{"startLoc":{"line":294,"col":32},"endLoc":{"line":296,"col":4},"count":1730,"ignored":0},{"startLoc":{"line":297,"col":3},"endLoc":{"line":298,"col":2},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":288,"col":7},"endLoc":{"line":288,"col":30},"trueCount":1932,"falseCount":2372,"group":[],"ignored":0},{"startLoc":{"line":291,"col":7},"endLoc":{"line":291,"col":27},"trueCount":642,"falseCount":1730,"group":[],"ignored":0},{"startLoc":{"line":294,"col":7},"endLoc":{"line":294,"col":30},"trueCount":1730,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":9},{"name":"clampValue","count":7,"regions":[{"startLoc":{"line":301,"col":1},"endLoc":{"line":316,"col":2},"count":7,"ignored":0},{"startLoc":{"line":302,"col":32},"endLoc":{"line":304,"col":4},"count":0,"ignored":0},{"startLoc":{"line":306,"col":31},"endLoc":{"line":308,"col":4},"count":0,"ignored":0},{"startLoc":{"line":309,"col":25},"endLoc":{"line":311,"col":4},"count":2,"ignored":0},{"startLoc":{"line":312,"col":25},"endLoc":{"line":314,"col":4},"count":2,"ignored":0},{"startLoc":{"line":315,"col":3},"endLoc":{"line":316,"col":2},"count":3,"ignored":0}],"branches":[{"startLoc":{"line":302,"col":7},"endLoc":{"line":302,"col":30},"trueCount":0,"falseCount":7,"group":[],"ignored":0},{"startLoc":{"line":306,"col":7},"endLoc":{"line":306,"col":29},"trueCount":0,"falseCount":7,"group":[],"ignored":0},{"startLoc":{"line":309,"col":7},"endLoc":{"line":309,"col":23},"trueCount":2,"falseCount":5,"group":[],"ignored":0},{"startLoc":{"line":312,"col":7},"endLoc":{"line":312,"col":23},"trueCount":2,"falseCount":3,"group":[],"ignored":0}],"ignored":0,"index":10},{"name":"isValidEnvironment","count":227,"regions":[{"startLoc":{"line":319,"col":1},"endLoc":{"line":331,"col":2},"count":227,"ignored":0},{"startLoc":{"line":325,"col":3},"endLoc":{"line":331,"col":2},"count":225,"ignored":0},{"startLoc":{"line":322,"col":46},"endLoc":{"line":324,"col":4},"count":2,"ignored":0}],"branches":[{"startLoc":{"line":320,"col":7},"endLoc":{"line":322,"col":44},"trueCount":2,"falseCount":225,"group":[],"ignored":0}],"ignored":0,"index":11},{"name":"validateRuleFields","count":33,"regions":[{"startLoc":{"line":338,"col":1},"endLoc":{"line":395,"col":2},"count":33,"ignored":0},{"startLoc":{"line":359,"col":3},"endLoc":{"line":376,"col":4},"count":42,"ignored":0},{"startLoc":{"line":381,"col":3},"endLoc":{"line":390,"col":4},"count":63,"ignored":0},{"startLoc":{"line":370,"col":12},"endLoc":{"line":375,"col":6},"count":42,"ignored":0},{"startLoc":{"line":361,"col":36},"endLoc":{"line":364,"col":6},"count":0,"ignored":0},{"startLoc":{"line":340,"col":29},"endLoc":{"line":342,"col":4},"count":0,"ignored":0},{"startLoc":{"line":343,"col":31},"endLoc":{"line":345,"col":4},"count":0,"ignored":0},{"startLoc":{"line":346,"col":42},"endLoc":{"line":348,"col":4},"count":0,"ignored":0},{"startLoc":{"line":350,"col":83},"endLoc":{"line":352,"col":4},"count":1,"ignored":0},{"startLoc":{"line":353,"col":38},"endLoc":{"line":355,"col":4},"count":0,"ignored":0},{"startLoc":{"line":356,"col":37},"endLoc":{"line":358,"col":4},"count":1,"ignored":0},{"startLoc":{"line":365,"col":34},"endLoc":{"line":367,"col":6},"count":0,"ignored":0},{"startLoc":{"line":368,"col":39},"endLoc":{"line":370,"col":6},"count":0,"ignored":0},{"startLoc":{"line":372,"col":61},"endLoc":{"line":374,"col":8},"count":0,"ignored":0},{"startLoc":{"line":377,"col":34},"endLoc":{"line":379,"col":4},"count":1,"ignored":0},{"startLoc":{"line":383,"col":57},"endLoc":{"line":385,"col":6},"count":2,"ignored":0},{"startLoc":{"line":386,"col":43},"endLoc":{"line":388,"col":6},"count":1,"ignored":0},{"startLoc":{"line":391,"col":75},"endLoc":{"line":393,"col":4},"count":0,"ignored":0},{"startLoc":{"line":394,"col":3},"endLoc":{"line":395,"col":2},"count":33,"ignored":0},{"startLoc":{"line":389,"col":5},"endLoc":{"line":390,"col":4},"count":63,"ignored":0}],"branches":[{"startLoc":{"line":340,"col":7},"endLoc":{"line":340,"col":27},"trueCount":0,"falseCount":33,"group":[],"ignored":0},{"startLoc":{"line":343,"col":7},"endLoc":{"line":343,"col":29},"trueCount":0,"falseCount":33,"group":[],"ignored":0},{"startLoc":{"line":346,"col":7},"endLoc":{"line":346,"col":40},"trueCount":0,"falseCount":33,"group":[],"ignored":0},{"startLoc":{"line":350,"col":7},"endLoc":{"line":350,"col":81},"trueCount":1,"falseCount":32,"group":[],"ignored":0},{"startLoc":{"line":353,"col":7},"endLoc":{"line":353,"col":36},"trueCount":0,"falseCount":33,"group":[],"ignored":0},{"startLoc":{"line":356,"col":7},"endLoc":{"line":356,"col":35},"trueCount":1,"falseCount":32,"group":[],"ignored":0},{"startLoc":{"line":361,"col":9},"endLoc":{"line":361,"col":34},"trueCount":0,"falseCount":42,"group":[],"ignored":0},{"startLoc":{"line":365,"col":9},"endLoc":{"line":365,"col":32},"trueCount":0,"falseCount":42,"group":[],"ignored":0},{"startLoc":{"line":368,"col":9},"endLoc":{"line":368,"col":37},"trueCount":0,"falseCount":42,"group":[],"ignored":0},{"startLoc":{"line":372,"col":11},"endLoc":{"line":372,"col":59},"trueCount":0,"falseCount":42,"group":[],"ignored":0},{"startLoc":{"line":377,"col":7},"endLoc":{"line":377,"col":32},"trueCount":1,"falseCount":32,"group":[],"ignored":0},{"startLoc":{"line":383,"col":9},"endLoc":{"line":383,"col":55},"trueCount":2,"falseCount":61,"group":[],"ignored":0},{"startLoc":{"line":386,"col":9},"endLoc":{"line":386,"col":41},"trueCount":1,"falseCount":62,"group":[],"ignored":0},{"startLoc":{"line":391,"col":7},"endLoc":{"line":391,"col":73},"trueCount":0,"falseCount":33,"group":[],"ignored":0}],"ignored":0,"index":12},{"name":"cloneDevices","count":1090,"regions":[{"startLoc":{"line":399,"col":1},"endLoc":{"line":406,"col":2},"count":1090,"ignored":0},{"startLoc":{"line":402,"col":3},"endLoc":{"line":404,"col":4},"count":4360,"ignored":0},{"startLoc":{"line":405,"col":3},"endLoc":{"line":406,"col":2},"count":1090,"ignored":0}],"branches":[],"ignored":0,"index":13},{"name":"cloneEnvironment","count":64409,"regions":[{"startLoc":{"line":408,"col":1},"endLoc":{"line":416,"col":2},"count":64409,"ignored":0},{"startLoc":{"line":409,"col":3},"endLoc":{"line":416,"col":2},"count":64409,"ignored":0}],"branches":[],"ignored":0,"index":14},{"name":"cloneCondition","count":6187,"regions":[{"startLoc":{"line":418,"col":1},"endLoc":{"line":421,"col":2},"count":6187,"ignored":0},{"startLoc":{"line":419,"col":3},"endLoc":{"line":421,"col":2},"count":6187,"ignored":0}],"branches":[],"ignored":0,"index":15},{"name":"cloneRuleAction","count":9711,"regions":[{"startLoc":{"line":423,"col":1},"endLoc":{"line":426,"col":2},"count":9711,"ignored":0},{"startLoc":{"line":424,"col":3},"endLoc":{"line":426,"col":2},"count":9711,"ignored":0}],"branches":[],"ignored":0,"index":16},{"name":"cloneRule","count":4425,"regions":[{"startLoc":{"line":428,"col":1},"endLoc":{"line":449,"col":2},"count":4425,"ignored":0},{"startLoc":{"line":437,"col":3},"endLoc":{"line":449,"col":2},"count":4425,"ignored":0},{"startLoc":{"line":430,"col":3},"endLoc":{"line":432,"col":4},"count":6187,"ignored":0},{"startLoc":{"line":434,"col":3},"endLoc":{"line":436,"col":4},"count":9711,"ignored":0}],"branches":[],"ignored":0,"index":17},{"name":"cloneRules","count":881,"regions":[{"startLoc":{"line":451,"col":1},"endLoc":{"line":457,"col":2},"count":881,"ignored":0},{"startLoc":{"line":453,"col":3},"endLoc":{"line":455,"col":4},"count":4417,"ignored":0},{"startLoc":{"line":456,"col":3},"endLoc":{"line":457,"col":2},"count":881,"ignored":0}],"branches":[],"ignored":0,"index":18},{"name":"cloneConditionTrace","count":444679,"regions":[{"startLoc":{"line":459,"col":1},"endLoc":{"line":469,"col":2},"count":444679,"ignored":0},{"startLoc":{"line":460,"col":3},"endLoc":{"line":469,"col":2},"count":444679,"ignored":0}],"branches":[],"ignored":0,"index":19},{"name":"cloneLogEntry","count":381156,"regions":[{"startLoc":{"line":471,"col":1},"endLoc":{"line":487,"col":2},"count":381156,"ignored":0},{"startLoc":{"line":472,"col":3},"endLoc":{"line":487,"col":2},"count":381156,"ignored":0}],"branches":[],"ignored":0,"index":20},{"name":"cloneDeviceChange","count":2476,"regions":[{"startLoc":{"line":489,"col":1},"endLoc":{"line":498,"col":2},"count":2476,"ignored":0},{"startLoc":{"line":490,"col":3},"endLoc":{"line":498,"col":2},"count":2476,"ignored":0}],"branches":[],"ignored":0,"index":21},{"name":"cloneExecutionRecord","count":63525,"regions":[{"startLoc":{"line":500,"col":1},"endLoc":{"line":534,"col":2},"count":63525,"ignored":0},{"startLoc":{"line":521,"col":3},"endLoc":{"line":534,"col":2},"count":63525,"ignored":0},{"startLoc":{"line":502,"col":3},"endLoc":{"line":504,"col":4},"count":190587,"ignored":0},{"startLoc":{"line":506,"col":3},"endLoc":{"line":508,"col":4},"count":444679,"ignored":0},{"startLoc":{"line":510,"col":3},"endLoc":{"line":512,"col":4},"count":381156,"ignored":0},{"startLoc":{"line":514,"col":3},"endLoc":{"line":516,"col":4},"count":2476,"ignored":0},{"startLoc":{"line":518,"col":3},"endLoc":{"line":520,"col":4},"count":2476,"ignored":0}],"branches":[],"ignored":0,"index":22},{"name":"capRecords","count":650,"regions":[{"startLoc":{"line":537,"col":1},"endLoc":{"line":544,"col":2},"count":650,"ignored":0},{"startLoc":{"line":540,"col":3},"endLoc":{"line":542,"col":4},"count":63318,"ignored":0},{"startLoc":{"line":543,"col":3},"endLoc":{"line":544,"col":2},"count":650,"ignored":0}],"branches":[{"startLoc":{"line":539,"col":25},"endLoc":{"line":539,"col":80},"trueCount":5,"falseCount":645,"group":[],"ignored":0}],"ignored":0,"index":23},{"name":"cloneAppState","count":445,"regions":[{"startLoc":{"line":546,"col":1},"endLoc":{"line":557,"col":2},"count":445,"ignored":0},{"startLoc":{"line":547,"col":3},"endLoc":{"line":557,"col":2},"count":445,"ignored":0}],"branches":[],"ignored":0,"index":24},{"name":"createDefaultState","count":7,"regions":[{"startLoc":{"line":560,"col":1},"endLoc":{"line":562,"col":2},"count":7,"ignored":0},{"startLoc":{"line":561,"col":3},"endLoc":{"line":562,"col":2},"count":7,"ignored":0}],"branches":[],"ignored":0,"index":25},{"name":"cloneEvaluationResult","count":2,"regions":[{"startLoc":{"line":564,"col":1},"endLoc":{"line":576,"col":2},"count":2,"ignored":0},{"startLoc":{"line":569,"col":3},"endLoc":{"line":576,"col":2},"count":2,"ignored":0},{"startLoc":{"line":566,"col":3},"endLoc":{"line":568,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":26},{"name":"createEmptyRecord","count":4,"regions":[{"startLoc":{"line":579,"col":1},"endLoc":{"line":594,"col":2},"count":4,"ignored":0},{"startLoc":{"line":581,"col":3},"endLoc":{"line":594,"col":2},"count":4,"ignored":0}],"branches":[],"ignored":0,"index":27},{"name":"createEmptyResult","count":2,"regions":[{"startLoc":{"line":596,"col":1},"endLoc":{"line":604,"col":2},"count":2,"ignored":0},{"startLoc":{"line":597,"col":3},"endLoc":{"line":604,"col":2},"count":2,"ignored":0}],"branches":[],"ignored":0,"index":28},{"name":"asRawObject","count":237,"regions":[{"startLoc":{"line":741,"col":1},"endLoc":{"line":749,"col":2},"count":237,"ignored":0},{"startLoc":{"line":742,"col":46},"endLoc":{"line":744,"col":4},"count":0,"ignored":0},{"startLoc":{"line":745,"col":58},"endLoc":{"line":747,"col":4},"count":0,"ignored":0},{"startLoc":{"line":748,"col":3},"endLoc":{"line":749,"col":2},"count":237,"ignored":0}],"branches":[{"startLoc":{"line":742,"col":7},"endLoc":{"line":742,"col":44},"trueCount":0,"falseCount":237,"group":[],"ignored":0},{"startLoc":{"line":745,"col":7},"endLoc":{"line":745,"col":56},"trueCount":0,"falseCount":237,"group":[],"ignored":0}],"ignored":0,"index":29},{"name":"asRawArray","count":82,"regions":[{"startLoc":{"line":751,"col":1},"endLoc":{"line":756,"col":2},"count":82,"ignored":0},{"startLoc":{"line":752,"col":71},"endLoc":{"line":754,"col":4},"count":0,"ignored":0},{"startLoc":{"line":755,"col":3},"endLoc":{"line":756,"col":2},"count":82,"ignored":0}],"branches":[{"startLoc":{"line":752,"col":7},"endLoc":{"line":752,"col":69},"trueCount":0,"falseCount":82,"group":[],"ignored":0}],"ignored":0,"index":30},{"name":"readNumber","count":403,"regions":[{"startLoc":{"line":758,"col":1},"endLoc":{"line":765,"col":2},"count":403,"ignored":0},{"startLoc":{"line":760,"col":49},"endLoc":{"line":762,"col":4},"count":0,"ignored":0},{"startLoc":{"line":763,"col":3},"endLoc":{"line":765,"col":2},"count":403,"ignored":0}],"branches":[{"startLoc":{"line":760,"col":7},"endLoc":{"line":760,"col":47},"trueCount":0,"falseCount":403,"group":[],"ignored":0},{"startLoc":{"line":764,"col":10},"endLoc":{"line":764,"col":42},"trueCount":403,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":31},{"name":"readString","count":868,"regions":[{"startLoc":{"line":767,"col":1},"endLoc":{"line":773,"col":2},"count":868,"ignored":0},{"startLoc":{"line":769,"col":49},"endLoc":{"line":771,"col":4},"count":0,"ignored":0},{"startLoc":{"line":772,"col":3},"endLoc":{"line":773,"col":2},"count":868,"ignored":0}],"branches":[{"startLoc":{"line":769,"col":7},"endLoc":{"line":769,"col":47},"trueCount":0,"falseCount":868,"group":[],"ignored":0}],"ignored":0,"index":32},{"name":"readBoolean","count":70,"regions":[{"startLoc":{"line":775,"col":1},"endLoc":{"line":781,"col":2},"count":70,"ignored":0},{"startLoc":{"line":777,"col":50},"endLoc":{"line":779,"col":4},"count":0,"ignored":0},{"startLoc":{"line":780,"col":3},"endLoc":{"line":781,"col":2},"count":70,"ignored":0}],"branches":[{"startLoc":{"line":777,"col":7},"endLoc":{"line":777,"col":48},"trueCount":0,"falseCount":70,"group":[],"ignored":0}],"ignored":0,"index":33},{"name":"readStringArray","count":6,"regions":[{"startLoc":{"line":783,"col":1},"endLoc":{"line":796,"col":2},"count":6,"ignored":0},{"startLoc":{"line":789,"col":3},"endLoc":{"line":794,"col":4},"count":24,"ignored":0},{"startLoc":{"line":785,"col":21},"endLoc":{"line":787,"col":4},"count":0,"ignored":0},{"startLoc":{"line":790,"col":37},"endLoc":{"line":792,"col":6},"count":0,"ignored":0},{"startLoc":{"line":795,"col":3},"endLoc":{"line":796,"col":2},"count":6,"ignored":0},{"startLoc":{"line":793,"col":5},"endLoc":{"line":794,"col":4},"count":24,"ignored":0}],"branches":[{"startLoc":{"line":785,"col":7},"endLoc":{"line":785,"col":19},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":790,"col":9},"endLoc":{"line":790,"col":35},"trueCount":0,"falseCount":24,"group":[],"ignored":0}],"ignored":0,"index":34},{"name":"readNumberArray","count":6,"regions":[{"startLoc":{"line":798,"col":1},"endLoc":{"line":811,"col":2},"count":6,"ignored":0},{"startLoc":{"line":804,"col":3},"endLoc":{"line":809,"col":4},"count":24,"ignored":0},{"startLoc":{"line":800,"col":21},"endLoc":{"line":802,"col":4},"count":0,"ignored":0},{"startLoc":{"line":805,"col":37},"endLoc":{"line":807,"col":6},"count":0,"ignored":0},{"startLoc":{"line":810,"col":3},"endLoc":{"line":811,"col":2},"count":6,"ignored":0},{"startLoc":{"line":808,"col":5},"endLoc":{"line":809,"col":4},"count":24,"ignored":0}],"branches":[{"startLoc":{"line":800,"col":7},"endLoc":{"line":800,"col":19},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":805,"col":9},"endLoc":{"line":805,"col":35},"trueCount":0,"falseCount":24,"group":[],"ignored":0}],"ignored":0,"index":35},{"name":"readEnvironment","count":10,"regions":[{"startLoc":{"line":813,"col":1},"endLoc":{"line":821,"col":2},"count":10,"ignored":0},{"startLoc":{"line":814,"col":3},"endLoc":{"line":821,"col":2},"count":10,"ignored":0}],"branches":[{"startLoc":{"line":820,"col":10},"endLoc":{"line":820,"col":46},"trueCount":10,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":36},{"name":"readTrace","count":48,"regions":[{"startLoc":{"line":823,"col":1},"endLoc":{"line":840,"col":2},"count":48,"ignored":0},{"startLoc":{"line":831,"col":3},"endLoc":{"line":840,"col":2},"count":48,"ignored":0},{"startLoc":{"line":825,"col":19},"endLoc":{"line":830,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":825,"col":7},"endLoc":{"line":825,"col":17},"trueCount":0,"falseCount":48,"group":[],"ignored":0}],"ignored":0,"index":37},{"name":"readLogEntry","count":42,"regions":[{"startLoc":{"line":842,"col":1},"endLoc":{"line":874,"col":2},"count":42,"ignored":0},{"startLoc":{"line":859,"col":3},"endLoc":{"line":874,"col":2},"count":42,"ignored":0},{"startLoc":{"line":844,"col":19},"endLoc":{"line":851,"col":4},"count":0,"ignored":0},{"startLoc":{"line":854,"col":31},"endLoc":{"line":856,"col":4},"count":24,"ignored":0},{"startLoc":{"line":856,"col":10},"endLoc":{"line":858,"col":4},"count":18,"ignored":0},{"startLoc":{"line":856,"col":43},"endLoc":{"line":858,"col":4},"count":18,"ignored":0}],"branches":[{"startLoc":{"line":844,"col":7},"endLoc":{"line":844,"col":17},"trueCount":0,"falseCount":42,"group":[],"ignored":0},{"startLoc":{"line":854,"col":7},"endLoc":{"line":854,"col":29},"trueCount":24,"falseCount":18,"group":[],"ignored":0},{"startLoc":{"line":856,"col":14},"endLoc":{"line":856,"col":41},"trueCount":18,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":38},{"name":"readDeviceChange","count":24,"regions":[{"startLoc":{"line":876,"col":1},"endLoc":{"line":890,"col":2},"count":24,"ignored":0},{"startLoc":{"line":882,"col":3},"endLoc":{"line":890,"col":2},"count":24,"ignored":0},{"startLoc":{"line":878,"col":19},"endLoc":{"line":881,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":878,"col":7},"endLoc":{"line":878,"col":17},"trueCount":0,"falseCount":24,"group":[],"ignored":0}],"ignored":0,"index":39},{"name":"readExecutionRecord","count":6,"regions":[{"startLoc":{"line":892,"col":1},"endLoc":{"line":946,"col":2},"count":6,"ignored":0},{"startLoc":{"line":933,"col":3},"endLoc":{"line":946,"col":2},"count":6,"ignored":0},{"startLoc":{"line":894,"col":19},"endLoc":{"line":896,"col":4},"count":0,"ignored":0},{"startLoc":{"line":901,"col":86},"endLoc":{"line":903,"col":4},"count":0,"ignored":0},{"startLoc":{"line":905,"col":29},"endLoc":{"line":907,"col":4},"count":0,"ignored":0},{"startLoc":{"line":909,"col":26},"endLoc":{"line":911,"col":4},"count":0,"ignored":0},{"startLoc":{"line":918,"col":73},"endLoc":{"line":920,"col":4},"count":0,"ignored":0},{"startLoc":{"line":922,"col":3},"endLoc":{"line":924,"col":4},"count":48,"ignored":0},{"startLoc":{"line":926,"col":3},"endLoc":{"line":928,"col":4},"count":42,"ignored":0},{"startLoc":{"line":930,"col":3},"endLoc":{"line":932,"col":4},"count":24,"ignored":0}],"branches":[{"startLoc":{"line":894,"col":7},"endLoc":{"line":894,"col":17},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":901,"col":7},"endLoc":{"line":901,"col":84},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":905,"col":7},"endLoc":{"line":905,"col":27},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":909,"col":7},"endLoc":{"line":909,"col":24},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":917,"col":7},"endLoc":{"line":918,"col":71},"trueCount":0,"falseCount":6,"group":[],"ignored":0}],"ignored":0,"index":40},{"name":"readRule","count":22,"regions":[{"startLoc":{"line":948,"col":1},"endLoc":{"line":1007,"col":2},"count":22,"ignored":0},{"startLoc":{"line":967,"col":3},"endLoc":{"line":980,"col":4},"count":30,"ignored":0},{"startLoc":{"line":982,"col":3},"endLoc":{"line":994,"col":4},"count":46,"ignored":0},{"startLoc":{"line":995,"col":3},"endLoc":{"line":1007,"col":2},"count":22,"ignored":0},{"startLoc":{"line":950,"col":19},"endLoc":{"line":952,"col":4},"count":0,"ignored":0},{"startLoc":{"line":963,"col":46},"endLoc":{"line":965,"col":4},"count":0,"ignored":0},{"startLoc":{"line":969,"col":21},"endLoc":{"line":971,"col":6},"count":0,"ignored":0},{"startLoc":{"line":975,"col":89},"endLoc":{"line":977,"col":6},"count":0,"ignored":0},{"startLoc":{"line":984,"col":21},"endLoc":{"line":986,"col":6},"count":0,"ignored":0},{"startLoc":{"line":989,"col":53},"endLoc":{"line":991,"col":6},"count":0,"ignored":0},{"startLoc":{"line":978,"col":5},"endLoc":{"line":980,"col":4},"count":30,"ignored":0},{"startLoc":{"line":992,"col":5},"endLoc":{"line":994,"col":4},"count":46,"ignored":0}],"branches":[{"startLoc":{"line":950,"col":7},"endLoc":{"line":950,"col":17},"trueCount":0,"falseCount":22,"group":[],"ignored":0},{"startLoc":{"line":962,"col":7},"endLoc":{"line":963,"col":44},"trueCount":0,"falseCount":22,"group":[],"ignored":0},{"startLoc":{"line":969,"col":9},"endLoc":{"line":969,"col":19},"trueCount":0,"falseCount":30,"group":[],"ignored":0},{"startLoc":{"line":975,"col":9},"endLoc":{"line":975,"col":87},"trueCount":0,"falseCount":30,"group":[],"ignored":0},{"startLoc":{"line":984,"col":9},"endLoc":{"line":984,"col":19},"trueCount":0,"falseCount":46,"group":[],"ignored":0},{"startLoc":{"line":989,"col":9},"endLoc":{"line":989,"col":51},"trueCount":0,"falseCount":46,"group":[],"ignored":0},{"startLoc":{"line":1006,"col":10},"endLoc":{"line":1006,"col":61},"trueCount":22,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":41},{"name":"sanitizeAppState","count":6,"regions":[{"startLoc":{"line":1013,"col":1},"endLoc":{"line":1100,"col":2},"count":6,"ignored":0},{"startLoc":{"line":1090,"col":3},"endLoc":{"line":1100,"col":2},"count":4,"ignored":0},{"startLoc":{"line":1036,"col":3},"endLoc":{"line":1043,"col":4},"count":16,"ignored":0},{"startLoc":{"line":1059,"col":3},"endLoc":{"line":1065,"col":4},"count":22,"ignored":0},{"startLoc":{"line":1073,"col":3},"endLoc":{"line":1079,"col":4},"count":6,"ignored":0},{"startLoc":{"line":1014,"col":25},"endLoc":{"line":1016,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1018,"col":7},"endLoc":{"line":1020,"col":4},"count":6,"ignored":0},{"startLoc":{"line":1020,"col":5},"endLoc":{"line":1022,"col":4},"count":1,"ignored":0},{"startLoc":{"line":1024,"col":22},"endLoc":{"line":1026,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1027,"col":65},"endLoc":{"line":1029,"col":4},"count":1,"ignored":0},{"startLoc":{"line":1032,"col":28},"endLoc":{"line":1034,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1039,"col":47},"endLoc":{"line":1041,"col":6},"count":0,"ignored":0},{"startLoc":{"line":1046,"col":24},"endLoc":{"line":1048,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1050,"col":29},"endLoc":{"line":1052,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1055,"col":26},"endLoc":{"line":1057,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1061,"col":24},"endLoc":{"line":1063,"col":6},"count":0,"ignored":0},{"startLoc":{"line":1068,"col":28},"endLoc":{"line":1070,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1075,"col":26},"endLoc":{"line":1077,"col":6},"count":0,"ignored":0},{"startLoc":{"line":1082,"col":45},"endLoc":{"line":1084,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1086,"col":26},"endLoc":{"line":1088,"col":4},"count":0,"ignored":0},{"startLoc":{"line":1042,"col":5},"endLoc":{"line":1043,"col":4},"count":16,"ignored":0},{"startLoc":{"line":1064,"col":5},"endLoc":{"line":1065,"col":4},"count":22,"ignored":0},{"startLoc":{"line":1078,"col":5},"endLoc":{"line":1079,"col":4},"count":6,"ignored":0}],"branches":[{"startLoc":{"line":1014,"col":7},"endLoc":{"line":1014,"col":23},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":1024,"col":7},"endLoc":{"line":1024,"col":20},"trueCount":0,"falseCount":5,"group":[],"ignored":0},{"startLoc":{"line":1027,"col":7},"endLoc":{"line":1027,"col":63},"trueCount":1,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1032,"col":7},"endLoc":{"line":1032,"col":26},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1039,"col":9},"endLoc":{"line":1039,"col":45},"trueCount":0,"falseCount":16,"group":[],"ignored":0},{"startLoc":{"line":1046,"col":7},"endLoc":{"line":1046,"col":22},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1050,"col":7},"endLoc":{"line":1050,"col":27},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1055,"col":7},"endLoc":{"line":1055,"col":24},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1061,"col":9},"endLoc":{"line":1061,"col":22},"trueCount":0,"falseCount":22,"group":[],"ignored":0},{"startLoc":{"line":1068,"col":7},"endLoc":{"line":1068,"col":26},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1071,"col":25},"endLoc":{"line":1071,"col":94},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1075,"col":9},"endLoc":{"line":1075,"col":24},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":1082,"col":7},"endLoc":{"line":1082,"col":43},"trueCount":0,"falseCount":4,"group":[],"ignored":0},{"startLoc":{"line":1086,"col":7},"endLoc":{"line":1086,"col":24},"trueCount":0,"falseCount":4,"group":[],"ignored":0}],"ignored":0,"index":42}],"exeLine":{"0":12,"1":13,"2":14,"3":15,"4":16,"5":17,"6":20,"7":25,"8":26,"9":27,"10":28,"11":29,"12":33,"13":34,"14":35,"15":36,"16":40,"17":41,"18":42,"19":46,"20":47,"21":48,"22":49,"23":50,"24":51,"25":52,"26":53,"27":54,"28":55,"29":59,"30":60,"31":61,"32":62,"33":63,"34":64,"35":65,"36":69,"37":70,"38":71,"39":72,"40":73,"41":74,"42":75,"43":76,"44":77,"45":78,"46":79,"47":80,"48":81,"49":85,"50":86,"51":87,"52":88,"53":89,"54":90,"55":94,"56":95,"57":96,"58":97,"59":98,"60":99,"61":100,"62":101,"63":102,"64":103,"65":104,"66":108,"67":109,"68":110,"69":111,"70":112,"71":113,"72":114,"73":115,"74":119,"75":120,"76":121,"77":122,"78":123,"79":124,"80":125,"81":129,"82":130,"83":131,"84":132,"85":133,"86":137,"87":138,"88":139,"89":140,"90":141,"91":142,"92":143,"93":144,"94":148,"95":149,"96":150,"97":153,"98":154,"99":155,"100":156,"101":157,"102":160,"103":161,"104":162,"105":163,"106":164,"107":165,"108":167,"109":168,"110":171,"111":172,"112":173,"113":174,"114":175,"115":178,"116":179,"117":183,"118":184,"119":185,"120":186,"121":187,"122":188,"123":189,"124":191,"125":192,"126":193,"127":194,"128":195,"129":201,"130":202,"131":203,"132":204,"133":205,"134":206,"135":207,"136":208,"137":211,"138":212,"139":213,"140":214,"141":215,"142":216,"143":217,"144":219,"145":220,"146":221,"147":222,"148":223,"149":226,"150":227,"151":228,"152":229,"153":231,"154":232,"155":234,"156":235,"157":237,"158":238,"159":239,"160":240,"161":243,"162":244,"163":245,"164":246,"165":247,"166":248,"167":249,"168":253,"169":255,"170":258,"171":263,"172":264,"173":267,"174":268,"175":271,"176":272,"177":273,"178":275,"179":278,"180":279,"181":282,"182":283,"183":287,"184":288,"185":289,"186":291,"187":292,"188":294,"189":295,"190":297,"191":301,"192":302,"193":303,"194":305,"195":306,"196":307,"197":309,"198":310,"199":312,"200":313,"201":315,"202":319,"203":320,"204":321,"205":322,"206":323,"207":325,"208":326,"209":327,"210":328,"211":329,"212":330,"213":338,"214":339,"215":340,"216":341,"217":343,"218":344,"219":346,"220":347,"221":350,"222":351,"223":353,"224":354,"225":356,"226":357,"227":359,"228":360,"229":361,"230":362,"231":363,"232":365,"233":366,"234":368,"235":369,"236":370,"237":371,"238":372,"239":373,"240":377,"241":378,"242":380,"243":381,"244":382,"245":383,"246":384,"247":386,"248":387,"249":389,"250":391,"251":392,"252":394,"253":399,"254":400,"255":401,"256":402,"257":403,"258":405,"259":408,"260":409,"261":410,"262":411,"263":412,"264":413,"265":415,"266":418,"267":419,"268":420,"269":423,"270":424,"271":425,"272":428,"273":429,"274":430,"275":431,"276":433,"277":434,"278":435,"279":437,"280":438,"281":439,"282":440,"283":441,"284":442,"285":443,"286":444,"287":445,"288":446,"289":448,"290":451,"291":452,"292":453,"293":454,"294":456,"295":459,"296":460,"297":461,"298":462,"299":463,"300":464,"301":465,"302":466,"303":468,"304":471,"305":472,"306":473,"307":474,"308":475,"309":476,"310":477,"311":478,"312":479,"313":480,"314":481,"315":482,"316":483,"317":484,"318":486,"319":489,"320":490,"321":491,"322":492,"323":493,"324":494,"325":495,"326":497,"327":500,"328":501,"329":502,"330":503,"331":505,"332":506,"333":507,"334":509,"335":510,"336":511,"337":513,"338":514,"339":515,"340":517,"341":518,"342":519,"343":521,"344":522,"345":523,"346":524,"347":525,"348":526,"349":527,"350":528,"351":529,"352":530,"353":531,"354":533,"355":537,"356":538,"357":539,"358":540,"359":541,"360":543,"361":546,"362":547,"363":548,"364":549,"365":550,"366":551,"367":552,"368":553,"369":554,"370":556,"371":560,"372":561,"373":564,"374":565,"375":566,"376":567,"377":569,"378":570,"379":571,"380":572,"381":573,"382":575,"383":579,"384":580,"385":581,"386":582,"387":583,"388":584,"389":585,"390":586,"391":587,"392":588,"393":589,"394":590,"395":591,"396":593,"397":596,"398":597,"399":598,"400":599,"401":600,"402":601,"403":603,"404":608,"405":611,"406":612,"407":613,"408":614,"409":615,"410":619,"411":620,"412":621,"413":622,"414":623,"415":624,"416":625,"417":626,"418":627,"419":629,"420":630,"421":632,"422":633,"423":635,"424":636,"425":637,"426":638,"427":639,"428":640,"429":641,"430":642,"431":644,"432":645,"433":646,"434":648,"435":649,"436":651,"437":652,"438":653,"439":654,"440":655,"441":656,"442":657,"443":658,"444":659,"445":661,"446":662,"447":663,"448":664,"449":666,"450":667,"451":669,"452":670,"453":671,"454":672,"455":673,"456":674,"457":675,"458":676,"459":677,"460":679,"461":680,"462":681,"463":682,"464":684,"465":685,"466":687,"467":688,"468":689,"469":690,"470":691,"471":692,"472":693,"473":694,"474":696,"475":697,"476":698,"477":700,"478":701,"479":706,"480":707,"481":708,"482":709,"483":710,"484":711,"485":713,"486":714,"487":715,"488":716,"489":717,"490":719,"491":720,"492":721,"493":722,"494":723,"495":727,"496":728,"497":729,"498":730,"499":731,"500":732,"501":733,"502":734,"503":739,"504":741,"505":742,"506":743,"507":745,"508":746,"509":748,"510":751,"511":752,"512":753,"513":755,"514":758,"515":759,"516":760,"517":761,"518":763,"519":764,"520":767,"521":768,"522":769,"523":770,"524":772,"525":775,"526":776,"527":777,"528":778,"529":780,"530":783,"531":784,"532":785,"533":786,"534":788,"535":789,"536":790,"537":791,"538":793,"539":795,"540":798,"541":799,"542":800,"543":801,"544":803,"545":804,"546":805,"547":806,"548":808,"549":810,"550":813,"551":814,"552":815,"553":816,"554":817,"555":818,"556":820,"557":823,"558":824,"559":825,"560":826,"561":827,"562":829,"563":831,"564":832,"565":833,"566":834,"567":835,"568":836,"569":837,"570":839,"571":842,"572":843,"573":844,"574":845,"575":846,"576":847,"577":848,"578":850,"579":852,"580":853,"581":854,"582":855,"583":856,"584":857,"585":859,"586":860,"587":861,"588":862,"589":863,"590":864,"591":865,"592":866,"593":867,"594":868,"595":869,"596":870,"597":871,"598":873,"599":876,"600":877,"601":878,"602":879,"603":880,"604":882,"605":883,"606":884,"607":885,"608":886,"609":887,"610":889,"611":892,"612":893,"613":894,"614":895,"615":897,"616":898,"617":899,"618":900,"619":901,"620":902,"621":904,"622":905,"623":906,"624":908,"625":909,"626":910,"627":912,"628":913,"629":914,"630":915,"631":916,"632":917,"633":918,"634":919,"635":921,"636":922,"637":923,"638":925,"639":926,"640":927,"641":929,"642":930,"643":931,"644":933,"645":934,"646":935,"647":936,"648":937,"649":938,"650":939,"651":940,"652":941,"653":942,"654":943,"655":945,"656":948,"657":949,"658":950,"659":951,"660":953,"661":954,"662":955,"663":956,"664":957,"665":958,"666":959,"667":960,"668":961,"669":962,"670":963,"671":964,"672":966,"673":967,"674":968,"675":969,"676":970,"677":972,"678":973,"679":974,"680":975,"681":976,"682":978,"683":979,"684":981,"685":982,"686":983,"687":984,"688":985,"689":987,"690":988,"691":989,"692":990,"693":992,"694":993,"695":995,"696":996,"697":997,"698":998,"699":999,"700":1000,"701":1001,"702":1002,"703":1003,"704":1004,"705":1006,"706":1013,"707":1014,"708":1015,"709":1017,"710":1018,"711":1019,"712":1020,"713":1021,"714":1023,"715":1024,"716":1025,"717":1027,"718":1028,"719":1031,"720":1032,"721":1033,"722":1035,"723":1036,"724":1037,"725":1038,"726":1039,"727":1040,"728":1042,"729":1045,"730":1046,"731":1047,"732":1049,"733":1050,"734":1051,"735":1054,"736":1055,"737":1056,"738":1058,"739":1059,"740":1060,"741":1061,"742":1062,"743":1064,"744":1067,"745":1068,"746":1069,"747":1071,"748":1072,"749":1073,"750":1074,"751":1075,"752":1076,"753":1078,"754":1081,"755":1082,"756":1083,"757":1085,"758":1086,"759":1087,"760":1090,"761":1091,"762":1092,"763":1093,"764":1094,"765":1095,"766":1096,"767":1097,"768":1099},"summary":{"lines":{"total":537,"covered":478,"pct":89.01,"executedLineCount":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,1,1,1,1,1,1,-1,-1,1,1,1,1,1,1,1,-1,1,1,1,1,1,-1,-1,1,1,1,1,-1,1,1,-1,1,1,-1,1,1,1,1,-1,-1,1,1,1,1,1,1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,4058,4058,-1,-1,125,125,-1,-1,125,125,1,-1,124,-1,-1,2876,2876,-1,-1,2869,2869,-1,-1,-1,4304,4304,1932,-1,2372,642,-1,1730,1730,-1,0,-1,-1,-1,7,7,0,-1,7,7,0,-1,7,2,-1,5,2,-1,3,-1,-1,-1,227,227,227,227,2,-1,225,225,225,225,225,225,-1,-1,-1,-1,-1,-1,-1,33,33,33,0,-1,33,0,-1,33,0,-1,-1,33,1,-1,33,0,-1,33,1,-1,42,42,42,0,0,-1,42,0,-1,42,0,0,42,42,0,-1,-1,-1,33,1,-1,33,63,63,63,2,-1,63,1,-1,63,-1,33,0,-1,33,-1,-1,-1,-1,1090,1090,1090,4360,4360,-1,1090,-1,-1,64409,64409,64409,64409,64409,64409,-1,64409,-1,-1,6187,6187,6187,-1,-1,9711,9711,9711,-1,-1,4425,4425,6187,6187,-1,4425,9711,9711,-1,4425,4425,4425,4425,4425,4425,4425,4425,4425,4425,-1,4425,-1,-1,881,881,4417,4417,-1,881,-1,-1,444679,444679,444679,444679,444679,444679,444679,444679,-1,444679,-1,-1,381156,381156,381156,381156,381156,381156,381156,381156,381156,381156,381156,381156,381156,381156,-1,381156,-1,-1,2476,2476,2476,2476,2476,2476,2476,-1,2476,-1,-1,63525,63525,190587,190587,-1,63525,444679,444679,-1,63525,381156,381156,-1,63525,2476,2476,-1,63525,2476,2476,-1,63525,63525,63525,63525,63525,63525,63525,63525,63525,63525,63525,-1,63525,-1,-1,-1,650,650,650,63318,63318,-1,650,-1,-1,445,445,445,445,445,445,445,445,445,-1,445,-1,-1,-1,7,7,-1,-1,2,2,0,0,-1,2,2,2,2,2,-1,2,-1,-1,-1,4,4,4,4,4,4,4,4,4,4,4,4,4,-1,4,-1,-1,2,2,2,2,2,2,-1,2,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,237,237,0,-1,237,0,-1,237,-1,-1,82,82,0,-1,82,-1,-1,403,403,403,0,-1,403,403,-1,-1,868,868,868,0,-1,868,-1,-1,70,70,70,0,-1,70,-1,-1,6,6,6,0,-1,6,24,24,0,-1,24,-1,6,-1,-1,6,6,6,0,-1,6,24,24,0,-1,24,-1,6,-1,-1,10,10,10,10,10,10,-1,10,-1,-1,48,48,48,0,0,-1,0,-1,48,48,48,48,48,48,48,-1,48,-1,-1,42,42,42,0,0,0,0,-1,0,-1,42,42,42,24,18,18,-1,42,42,42,42,42,42,42,42,42,42,42,42,42,-1,42,-1,-1,24,24,24,0,0,-1,24,24,24,24,24,24,-1,24,-1,-1,6,6,6,0,-1,6,6,6,6,6,0,-1,6,6,0,-1,6,6,0,-1,6,6,6,6,6,6,6,0,-1,6,48,48,-1,6,42,42,-1,6,24,24,-1,6,6,6,6,6,6,6,6,6,6,6,-1,6,-1,-1,22,22,22,0,-1,22,22,22,22,22,22,22,22,22,22,22,0,-1,22,30,30,30,0,-1,30,30,30,30,0,-1,30,30,-1,22,46,46,46,0,-1,46,46,46,0,-1,46,46,-1,22,22,22,22,22,22,22,22,22,22,-1,22,-1,-1,-1,-1,-1,-1,6,6,0,-1,6,6,6,1,1,-1,6,5,0,-1,5,1,-1,-1,6,4,0,-1,6,16,16,16,16,0,-1,16,-1,-1,6,4,0,-1,6,4,0,-1,-1,6,4,0,-1,6,22,22,22,0,-1,22,-1,-1,6,4,0,-1,4,6,6,6,6,0,-1,6,-1,-1,6,4,0,-1,6,4,0,-1,-1,4,4,4,4,4,4,4,4,-1,4,-1,-1]},"functions":{"total":43,"covered":43,"pct":100},"branches":{"total":134,"covered":81,"pct":60.45}}},"title":"Models.ets.html","relativeHome":"../index.html"};
+    }
+  };
+
+  const app = Vue.createApp(App);
+  app.use(ElementPlus);
+  app.mount("#app");
+
+  window.onload = function () {
+    prettyPrint();
+  }
+</script>
+
+<style scoped>
+  table.coverage {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+
+  table.coverage td {
+    margin: 0;
+    padding: 0;
+    vertical-align: top;
+  }
+
+  table.coverage td.line-count {
+    width: 12%;
+    text-align: right;
+    padding: 0 5px 0 20px;
+  }
+
+  table.coverage td.line-coverage {
+    text-align: right;
+    padding-right: 10px;
+    min-width: 20px;
+  }
+
+  table.coverage td span.cline-any {
+    display: inline-block;
+    padding: 0 5px;
+    width: 100%;
+    height: 18px;
+  }
+
+  .low,
+  .cline-no {
+    background: #FCE1E5
+  }
+
+  .high,
+  .cline-yes {
+    background: rgb(230, 245, 208)
+  }
+
+  span.cline-neutral {
+    background: #eaeaea;
+  }
+
+  pre.prettyprint {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .el-main {
+    box-sizing: border-box;
+    display: block;
+    flex: 1;
+    flex-basis: auto;
+    overflow: auto;
+    padding: var(--el-main-padding)
+  }
+
+  .el-container {
+    min-height: 100vh;
+    height: 100%;
+  }
+
+  .footer {
+    font-size: small;
+  }
+
+  .el-row {
+    margin-bottom: 20px;
+  }
+
+  .el-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .el-col {
+    border-radius: 4px;
+  }
+
+  .green {
+    color: var(--el-color-success);
+  }
+
+  .red {
+    color: var(--el-color-error);
+  }
+
+  .linenums li {
+    height: 18px;
+    line-height: 18px;
+  }
+
+  li.L0,
+  li.L1,
+  li.L2,
+  li.L3,
+  li.L5,
+  li.L6,
+  li.L7,
+  li.L8 {
+    list-style-type: decimal
+  }
+
+  .el-col-5 {
+    max-width: 100%;
+  }
+
+  .el-col-3 {
+    max-width: 100%;
+  }
+
+</style>
+
+</html>

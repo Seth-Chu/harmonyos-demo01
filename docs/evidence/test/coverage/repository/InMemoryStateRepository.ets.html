@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Import style -->
+  <link rel="stylesheet" href="../index.css" />
+  <link rel="stylesheet" href="../prettify.css" />
+  <!-- Import Vue 3 -->
+  <script src="../vue.global.prod.js"></script>
+  <!-- Import component library -->
+  <script src="../index.full.min.js"></script>
+  <script src="../prettify.js"></script>
+  <meta charset="UTF-8">
+  <title>Coverage</title>
+</head>
+
+<body>
+  <div id="app" class="common-layout">
+    <el-container>
+      <el-header>
+        <el-row :gutter="10">
+          <el-col :span="5">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <el-link type="primary" :href="relativeHome">
+                    <h2>&lt;</h2>
+                  </el-link>
+                </el-text></div>
+              <div><el-text class="mx-1 "><h2>{{title}}</h2></el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info"></el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.functions.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Functions</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.functions.covered}}/{{file.summary.functions.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.branches.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Branches</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.branches.covered}}/{{file.summary.branches.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.lines.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Lines</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.lines.covered}}/{{file.summary.lines.total}}</el-text></div>
+            </el-space>
+          </el-col>
+        </el-row>
+        <el-divider />
+      </el-header>
+      <el-main>
+        <el-row>
+        </el-row>
+        <pre>
+          <table class="coverage">
+            <tr>
+              <td class="line-count quiet">
+                <pre class="prettyprint lang-js">
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+                </pre>
+        </td>
+        <td class="text">
+          <pre class="prettyprint linenums lang-js">
+/** 
+ * InMemoryStateRepository.ets 
+ * M4 纯内存测试替身：零系统依赖、零装饰器。 
+ * 用字符串字段模拟 Preferences 的 JSON 存储，供 Local Unit Test 验证 
+ * 首次启动默认态、正常恢复、破损回落、备份留档、records 上限与清空日志。 
+ */ 
+ 
+import { 
+  AppState, 
+  cloneAppState, 
+  createDefaultState 
+} from &#39;../model/Models&#39;; 
+import { IStateRepository, sanitizeAppState } from &#39;./IStateRepository&#39;; 
+ 
+export class InMemoryStateRepository implements IStateRepository { 
+  private stored: string = &#39;&#39;; 
+  private backup: string = &#39;&#39;; 
+ 
+  /** 注入任意原始串（合法或破损），用于模拟启动时的持久化内容。 */ 
+  seedCorrupt(raw: string): void { 
+    this.stored = raw; 
+    this.backup = &#39;&#39;; 
+  } 
+ 
+  async load(): Promise&lt;AppState&gt; { 
+    if (this.stored.length === 0) { 
+      const initial: AppState = createDefaultState(); 
+      this.stored = JSON.stringify(cloneAppState(initial)); 
+      this.backup = &#39;&#39;; 
+      return cloneAppState(initial); 
+    } 
+    const restored: AppState | null = sanitizeAppState(this.stored); 
+    if (restored === null) { 
+      this.backup = this.stored; 
+      const fallback: AppState = createDefaultState(); 
+      this.stored = JSON.stringify(cloneAppState(fallback)); 
+      return cloneAppState(fallback); 
+    } 
+    this.backup = &#39;&#39;; 
+    this.stored = JSON.stringify(cloneAppState(restored)); 
+    return cloneAppState(restored); 
+  } 
+ 
+  async save(state: AppState): Promise&lt;void&gt; { 
+    // cloneAppState 内部已按 MAX_RECORDS 裁剪 records（B9）。 
+    this.stored = JSON.stringify(cloneAppState(state)); 
+  } 
+ 
+  async clearRecords(): Promise&lt;void&gt; { 
+    const base: AppState | null = this.stored.length === 0 
+      ? createDefaultState() 
+      : sanitizeAppState(this.stored); 
+    const next: AppState = base === null ? createDefaultState() : cloneAppState(base); 
+    next.records = []; 
+    this.stored = JSON.stringify(next); 
+  } 
+ 
+  async readBackup(): Promise&lt;string&gt; { 
+    return this.backup; 
+  } 
+} 
+
+              </pre>
+        </td>
+        </tr>
+        </table>
+        </pre>
+      </el-main>
+      <el-footer align="middle" class="footer">
+        Code coverage generated by <el-link href="https://github.com/SMAT-Lab/bjc" type="primary"
+          target="_blank">bjc</el-link> at {{date}}
+      </el-footer>
+    </el-container>
+  </div>
+</body>
+
+<script>
+  const App = {
+    data() {
+      return {"date":"Sun Nov 15 2026 00:48:43 GMT+0800 (China Standard Time)","file":{"version":"bjc v1.0.0","versionCode":10000,"path":"/Users/yushu/DevEcoStudioProjects/MyApplication/entry/src/main/ets/repository/InMemoryStateRepository.ets","hash":"95f97374cad8cef6eeaf772cae8236375f435f249df942934c1b8e2995bdb9e0","lineCnt":62,"count":0,"projectPath":"/Users/yushu/DevEcoStudioProjects/MyApplication","projectPathHash":"93e39033069ea2f96365e7da4625e765b3ebb7cf202b70bec278c65ceca96dae","functions":[{"name":"InMemoryStateRepository.seedCorrupt","count":3,"regions":[{"startLoc":{"line":20,"col":3},"endLoc":{"line":23,"col":4},"count":3,"ignored":0},{"startLoc":{"line":21,"col":5},"endLoc":{"line":23,"col":4},"count":3,"ignored":0}],"branches":[],"ignored":0,"index":0},{"name":"InMemoryStateRepository.load","count":6,"regions":[{"startLoc":{"line":25,"col":3},"endLoc":{"line":42,"col":4},"count":6,"ignored":0},{"startLoc":{"line":26,"col":35},"endLoc":{"line":31,"col":6},"count":0,"ignored":0},{"startLoc":{"line":33,"col":28},"endLoc":{"line":38,"col":6},"count":2,"ignored":0},{"startLoc":{"line":39,"col":5},"endLoc":{"line":42,"col":4},"count":4,"ignored":0}],"branches":[{"startLoc":{"line":26,"col":9},"endLoc":{"line":26,"col":33},"trueCount":0,"falseCount":6,"group":[],"ignored":0},{"startLoc":{"line":33,"col":9},"endLoc":{"line":33,"col":26},"trueCount":2,"falseCount":4,"group":[],"ignored":0}],"ignored":0,"index":1},{"name":"InMemoryStateRepository.save","count":1,"regions":[{"startLoc":{"line":44,"col":3},"endLoc":{"line":47,"col":4},"count":1,"ignored":0},{"startLoc":{"line":46,"col":5},"endLoc":{"line":47,"col":4},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":2},{"name":"InMemoryStateRepository.clearRecords","count":0,"regions":[{"startLoc":{"line":49,"col":3},"endLoc":{"line":56,"col":4},"count":0,"ignored":0},{"startLoc":{"line":50,"col":5},"endLoc":{"line":56,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":50,"col":35},"endLoc":{"line":52,"col":38},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":53,"col":28},"endLoc":{"line":53,"col":86},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":3},{"name":"InMemoryStateRepository.readBackup","count":2,"regions":[{"startLoc":{"line":58,"col":3},"endLoc":{"line":60,"col":4},"count":2,"ignored":0},{"startLoc":{"line":59,"col":5},"endLoc":{"line":60,"col":4},"count":2,"ignored":0}],"branches":[],"ignored":0,"index":4}],"exeLine":{"0":8,"1":9,"2":10,"3":11,"4":12,"5":13,"6":15,"7":16,"8":17,"9":20,"10":21,"11":22,"12":25,"13":26,"14":27,"15":28,"16":29,"17":30,"18":32,"19":33,"20":34,"21":35,"22":36,"23":37,"24":39,"25":40,"26":41,"27":44,"28":46,"29":49,"30":50,"31":51,"32":52,"33":53,"34":54,"35":55,"36":58,"37":59},"summary":{"lines":{"total":29,"covered":18,"pct":62.07,"executedLineCount":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,3,3,3,-1,-1,6,6,0,0,0,0,-1,6,6,2,2,2,2,-1,4,4,4,-1,-1,1,-1,1,-1,-1,0,0,0,0,0,0,0,-1,-1,2,2,-1,-1,-1]},"functions":{"total":5,"covered":4,"pct":80},"branches":{"total":8,"covered":3,"pct":37.5}}},"title":"InMemoryStateRepository.ets.html","relativeHome":"../index.html"};
+    }
+  };
+
+  const app = Vue.createApp(App);
+  app.use(ElementPlus);
+  app.mount("#app");
+
+  window.onload = function () {
+    prettyPrint();
+  }
+</script>
+
+<style scoped>
+  table.coverage {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+
+  table.coverage td {
+    margin: 0;
+    padding: 0;
+    vertical-align: top;
+  }
+
+  table.coverage td.line-count {
+    width: 12%;
+    text-align: right;
+    padding: 0 5px 0 20px;
+  }
+
+  table.coverage td.line-coverage {
+    text-align: right;
+    padding-right: 10px;
+    min-width: 20px;
+  }
+
+  table.coverage td span.cline-any {
+    display: inline-block;
+    padding: 0 5px;
+    width: 100%;
+    height: 18px;
+  }
+
+  .low,
+  .cline-no {
+    background: #FCE1E5
+  }
+
+  .high,
+  .cline-yes {
+    background: rgb(230, 245, 208)
+  }
+
+  span.cline-neutral {
+    background: #eaeaea;
+  }
+
+  pre.prettyprint {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .el-main {
+    box-sizing: border-box;
+    display: block;
+    flex: 1;
+    flex-basis: auto;
+    overflow: auto;
+    padding: var(--el-main-padding)
+  }
+
+  .el-container {
+    min-height: 100vh;
+    height: 100%;
+  }
+
+  .footer {
+    font-size: small;
+  }
+
+  .el-row {
+    margin-bottom: 20px;
+  }
+
+  .el-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .el-col {
+    border-radius: 4px;
+  }
+
+  .green {
+    color: var(--el-color-success);
+  }
+
+  .red {
+    color: var(--el-color-error);
+  }
+
+  .linenums li {
+    height: 18px;
+    line-height: 18px;
+  }
+
+  li.L0,
+  li.L1,
+  li.L2,
+  li.L3,
+  li.L5,
+  li.L6,
+  li.L7,
+  li.L8 {
+    list-style-type: decimal
+  }
+
+  .el-col-5 {
+    max-width: 100%;
+  }
+
+  .el-col-3 {
+    max-width: 100%;
+  }
+
+</style>
+
+</html>

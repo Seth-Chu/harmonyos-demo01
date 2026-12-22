@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Import style -->
+  <link rel="stylesheet" href="../index.css" />
+  <link rel="stylesheet" href="../prettify.css" />
+  <!-- Import Vue 3 -->
+  <script src="../vue.global.prod.js"></script>
+  <!-- Import component library -->
+  <script src="../index.full.min.js"></script>
+  <script src="../prettify.js"></script>
+  <meta charset="UTF-8">
+  <title>Coverage</title>
+</head>
+
+<body>
+  <div id="app" class="common-layout">
+    <el-container>
+      <el-header>
+        <el-row :gutter="10">
+          <el-col :span="5">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <el-link type="primary" :href="relativeHome">
+                    <h2>&lt;</h2>
+                  </el-link>
+                </el-text></div>
+              <div><el-text class="mx-1 "><h2>{{title}}</h2></el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info"></el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.functions.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Functions</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.functions.covered}}/{{file.summary.functions.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.branches.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Branches</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.branches.covered}}/{{file.summary.branches.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.lines.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Lines</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.lines.covered}}/{{file.summary.lines.total}}</el-text></div>
+            </el-space>
+          </el-col>
+        </el-row>
+        <el-divider />
+      </el-header>
+      <el-main>
+        <el-row>
+        </el-row>
+        <pre>
+          <table class="coverage">
+            <tr>
+              <td class="line-count quiet">
+                <pre class="prettyprint lang-js">
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+                </pre>
+        </td>
+        <td class="text">
+          <pre class="prettyprint linenums lang-js">
+/** 
+ * StateRepository.ets 
+ * M4 生产实现：基于 Preferences 的持久化仓储。 
+ * 
+ * 【本文件是全工程唯一引用 Preferences（ArkData Kit）的位置】 
+ * 
+ * 存储约定（与 Models 常量逐字一致）： 
+ *   文件名 STORAGE_NAME = &#39;dormlink_state&#39; 
+ *   主键   STORAGE_KEY  = &#39;app_state&#39; 
+ *   备用键 STORAGE_BACKUP_KEY = &#39;app_state_backup&#39; 
+ *   schemaVersion = 1 
+ * 
+ * 契约： 
+ *   load()        读主键 → JSON.parse + sanitizeAppState 白名单校验； 
+ *                 空串 → 落盘 DEFAULT_STATE 并返回； 
+ *                 破损/schemaVersion≠1 → 原串写入 backup 键 → 回落 DEFAULT_STATE，不抛异常。 
+ *   save(state)   先 cloneAppState + capRecords（FIFO ≤200）再序列化， 
+ *                 put 之后 await flush() 才 resolve（先落盘再反馈，EX-06）。 
+ *   clearRecords() 清空历史日志后落盘。 
+ *   readBackup()  读 backup 键，无则返回空串。 
+ */ 
+ 
+import { preferences } from &#39;@kit.ArkData&#39;; 
+import { common } from &#39;@kit.AbilityKit&#39;; 
+import { hilog } from &#39;@kit.PerformanceAnalysisKit&#39;; 
+import { 
+  AppState, 
+  STORAGE_BACKUP_KEY, 
+  STORAGE_KEY, 
+  STORAGE_NAME, 
+  capRecords, 
+  cloneAppState, 
+  createDefaultState 
+} from &#39;../model/Models&#39;; 
+import { IStateRepository, sanitizeAppState } from &#39;./IStateRepository&#39;; 
+ 
+const DOMAIN: number = 0x0000; 
+const TAG: string = &#39;DormLinkRepository&#39;; 
+ 
+export class StateRepository implements IStateRepository { 
+  private context: common.UIAbilityContext; 
+ 
+  constructor(context: common.UIAbilityContext) { 
+    this.context = context; 
+  } 
+ 
+  /** 打开（或创建）Preferences 实例。失败时记录日志并抛出，由上层统一回落。 */ 
+  private async openStore(): Promise&lt;preferences.Preferences&gt; { 
+    const options: preferences.Options = { name: STORAGE_NAME }; 
+    try { 
+      const store: preferences.Preferences = await preferences.getPreferences(this.context, options); 
+      return store; 
+    } catch (err) { 
+      hilog.error(DOMAIN, TAG, &#39;openStore failed: %{public}s&#39;, JSON.stringify(err)); 
+      throw err as Error; 
+    } 
+  } 
+ 
+  /** 读取主键原始串；不存在或类型不符时返回空串。 */ 
+  private async readRaw(store: preferences.Preferences): Promise&lt;string&gt; { 
+    try { 
+      const value: preferences.ValueType = await store.get(STORAGE_KEY, &#39;&#39;); 
+      return typeof value === &#39;string&#39; ? value : &#39;&#39;; 
+    } catch (err) { 
+      hilog.error(DOMAIN, TAG, &#39;readRaw failed: %{public}s&#39;, JSON.stringify(err)); 
+      return &#39;&#39;; 
+    } 
+  } 
+ 
+  /** 
+   * 写入状态：先按 MAX_RECORDS 裁剪，再序列化、put、flush。 
+   * 必须以 flush 完成作为 resolve 时机，否则进程被杀会丢数据。 
+   */ 
+  private async writeState(store: preferences.Preferences, state: AppState): Promise&lt;void&gt; { 
+    const copy: AppState = cloneAppState(state); 
+    copy.records = capRecords(copy.records); 
+    const json: string = JSON.stringify(copy); 
+    try { 
+      await store.put(STORAGE_KEY, json); 
+      await store.flush(); 
+    } catch (err) { 
+      hilog.error(DOMAIN, TAG, &#39;writeState failed: %{public}s&#39;, JSON.stringify(err)); 
+      throw err as Error; 
+    } 
+  } 
+ 
+  /** 读取状态；任何异常都不向外抛，统一回落默认态。 */ 
+  async load(): Promise&lt;AppState&gt; { 
+    try { 
+      const store: preferences.Preferences = await this.openStore(); 
+      const raw: string = await this.readRaw(store); 
+ 
+      // 首次启动：无持久化内容 → 落盘默认态后返回 
+      if (raw.length === 0) { 
+        const initial: AppState = createDefaultState(); 
+        await this.writeState(store, initial); 
+        return createDefaultState(); 
+      } 
+ 
+      // 有原始串：白名单校验，禁止直接 as AppState 信任 
+      const parsed: AppState | null = sanitizeAppState(raw); 
+      if (parsed === null) { 
+        // 破损或 schemaVersion 不符：保留原串供排查，回落默认态 
+        await store.put(STORAGE_BACKUP_KEY, raw); 
+        await store.flush(); 
+        const fallback: AppState = createDefaultState(); 
+        await this.writeState(store, fallback); 
+        hilog.warn(DOMAIN, TAG, &#39;%{public}s&#39;, &#39;state corrupted, fallback to default&#39;); 
+        return createDefaultState(); 
+      } 
+ 
+      // 合法：再确保 records 满足上限后返回 
+      const restored: AppState = cloneAppState(parsed); 
+      restored.records = capRecords(restored.records); 
+      return restored; 
+    } catch (err) { 
+      hilog.error(DOMAIN, TAG, &#39;load failed: %{public}s&#39;, JSON.stringify(err)); 
+      return createDefaultState(); 
+    } 
+  } 
+ 
+  async save(state: AppState): Promise&lt;void&gt; { 
+    try { 
+      const store: preferences.Preferences = await this.openStore(); 
+      await this.writeState(store, state); 
+    } catch (err) { 
+      // 写盘失败不阻断内存态与 UI（EX-06）；下次 flush/onBackground 会再次尝试。 
+      hilog.error(DOMAIN, TAG, &#39;save failed: %{public}s&#39;, JSON.stringify(err)); 
+    } 
+  } 
+ 
+  /** 清空历史日志（保留规则/设备/环境），并落盘。 */ 
+  async clearRecords(): Promise&lt;void&gt; { 
+    const current: AppState = await this.load(); 
+    current.records = []; 
+    await this.save(current); 
+  } 
+ 
+  async readBackup(): Promise&lt;string&gt; { 
+    try { 
+      const store: preferences.Preferences = await this.openStore(); 
+      const value: preferences.ValueType = await store.get(STORAGE_BACKUP_KEY, &#39;&#39;); 
+      return typeof value === &#39;string&#39; ? value : &#39;&#39;; 
+    } catch (err) { 
+      hilog.error(DOMAIN, TAG, &#39;readBackup failed: %{public}s&#39;, JSON.stringify(err)); 
+      return &#39;&#39;; 
+    } 
+  } 
+} 
+
+              </pre>
+        </td>
+        </tr>
+        </table>
+        </pre>
+      </el-main>
+      <el-footer align="middle" class="footer">
+        Code coverage generated by <el-link href="https://github.com/SMAT-Lab/bjc" type="primary"
+          target="_blank">bjc</el-link> at {{date}}
+      </el-footer>
+    </el-container>
+  </div>
+</body>
+
+<script>
+  const App = {
+    data() {
+      return {"date":"Sun Nov 15 2026 00:48:43 GMT+0800 (China Standard Time)","file":{"version":"bjc v1.0.0","versionCode":10000,"path":"/Users/yushu/DevEcoStudioProjects/MyApplication/entry/src/main/ets/repository/StateRepository.ets","hash":"7675c0a80eea735f8ac5a8254c946997157c81f1a696fcc42648e62dc1ccf697","lineCnt":150,"count":0,"projectPath":"/Users/yushu/DevEcoStudioProjects/MyApplication","projectPathHash":"93e39033069ea2f96365e7da4625e765b3ebb7cf202b70bec278c65ceca96dae","functions":[{"name":"StateRepository.constructor","count":0,"regions":[{"startLoc":{"line":43,"col":3},"endLoc":{"line":45,"col":4},"count":0,"ignored":0},{"startLoc":{"line":44,"col":5},"endLoc":{"line":45,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":0},{"name":"StateRepository.openStore","count":0,"regions":[{"startLoc":{"line":48,"col":3},"endLoc":{"line":57,"col":4},"count":0,"ignored":0},{"startLoc":{"line":50,"col":9},"endLoc":{"line":53,"col":6},"count":0,"ignored":0},{"startLoc":{"line":53,"col":7},"endLoc":{"line":56,"col":6},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":1},{"name":"StateRepository.readRaw","count":0,"regions":[{"startLoc":{"line":60,"col":3},"endLoc":{"line":68,"col":4},"count":0,"ignored":0},{"startLoc":{"line":61,"col":9},"endLoc":{"line":64,"col":6},"count":0,"ignored":0},{"startLoc":{"line":64,"col":7},"endLoc":{"line":67,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":63,"col":14},"endLoc":{"line":63,"col":52},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":2},{"name":"StateRepository.writeState","count":0,"regions":[{"startLoc":{"line":74,"col":3},"endLoc":{"line":85,"col":4},"count":0,"ignored":0},{"startLoc":{"line":78,"col":9},"endLoc":{"line":81,"col":6},"count":0,"ignored":0},{"startLoc":{"line":81,"col":7},"endLoc":{"line":84,"col":6},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":3},{"name":"StateRepository.load","count":0,"regions":[{"startLoc":{"line":88,"col":3},"endLoc":{"line":120,"col":4},"count":0,"ignored":0},{"startLoc":{"line":89,"col":9},"endLoc":{"line":116,"col":6},"count":0,"ignored":0},{"startLoc":{"line":102,"col":28},"endLoc":{"line":110,"col":8},"count":0,"ignored":0},{"startLoc":{"line":94,"col":29},"endLoc":{"line":98,"col":8},"count":0,"ignored":0},{"startLoc":{"line":116,"col":7},"endLoc":{"line":119,"col":6},"count":0,"ignored":0},{"startLoc":{"line":113,"col":7},"endLoc":{"line":116,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":94,"col":11},"endLoc":{"line":94,"col":27},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":102,"col":11},"endLoc":{"line":102,"col":26},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":4},{"name":"StateRepository.save","count":0,"regions":[{"startLoc":{"line":122,"col":3},"endLoc":{"line":130,"col":4},"count":0,"ignored":0},{"startLoc":{"line":123,"col":9},"endLoc":{"line":126,"col":6},"count":0,"ignored":0},{"startLoc":{"line":126,"col":7},"endLoc":{"line":129,"col":6},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":5},{"name":"StateRepository.clearRecords","count":0,"regions":[{"startLoc":{"line":133,"col":3},"endLoc":{"line":137,"col":4},"count":0,"ignored":0},{"startLoc":{"line":134,"col":5},"endLoc":{"line":137,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":6},{"name":"StateRepository.readBackup","count":0,"regions":[{"startLoc":{"line":139,"col":3},"endLoc":{"line":148,"col":4},"count":0,"ignored":0},{"startLoc":{"line":140,"col":9},"endLoc":{"line":144,"col":6},"count":0,"ignored":0},{"startLoc":{"line":144,"col":7},"endLoc":{"line":147,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":143,"col":14},"endLoc":{"line":143,"col":52},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":7}],"exeLine":{"0":23,"1":24,"2":25,"3":26,"4":27,"5":28,"6":29,"7":30,"8":31,"9":32,"10":33,"11":34,"12":35,"13":37,"14":38,"15":40,"16":41,"17":43,"18":44,"19":48,"20":49,"21":50,"22":51,"23":52,"24":53,"25":54,"26":55,"27":60,"28":61,"29":62,"30":63,"31":64,"32":65,"33":66,"34":74,"35":75,"36":76,"37":77,"38":78,"39":79,"40":80,"41":81,"42":82,"43":83,"44":88,"45":89,"46":90,"47":91,"48":94,"49":95,"50":96,"51":97,"52":101,"53":102,"54":104,"55":105,"56":106,"57":107,"58":108,"59":109,"60":113,"61":114,"62":115,"63":116,"64":117,"65":118,"66":122,"67":123,"68":124,"69":125,"70":126,"71":128,"72":133,"73":134,"74":135,"75":136,"76":139,"77":140,"78":141,"79":142,"80":143,"81":144,"82":145,"83":146},"summary":{"lines":{"total":67,"covered":0,"pct":0,"executedLineCount":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,0,-1,-1,-1,0,0,0,0,0,0,0,0,-1,-1,-1,-1,0,0,0,0,0,0,0,-1,-1,-1,-1,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-1,0,0,0,0,-1,-1,0,0,0,0,-1,-1,-1,0,0,-1,0,0,0,0,0,0,-1,-1,-1,0,0,0,0,0,0,-1,-1,-1,0,0,0,0,0,-1,0,-1,-1,-1,-1,0,0,0,0,-1,-1,0,0,0,0,0,0,0,0,-1,-1,-1,-1]},"functions":{"total":8,"covered":0,"pct":0},"branches":{"total":8,"covered":0,"pct":0}}},"title":"StateRepository.ets.html","relativeHome":"../index.html"};
+    }
+  };
+
+  const app = Vue.createApp(App);
+  app.use(ElementPlus);
+  app.mount("#app");
+
+  window.onload = function () {
+    prettyPrint();
+  }
+</script>
+
+<style scoped>
+  table.coverage {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+
+  table.coverage td {
+    margin: 0;
+    padding: 0;
+    vertical-align: top;
+  }
+
+  table.coverage td.line-count {
+    width: 12%;
+    text-align: right;
+    padding: 0 5px 0 20px;
+  }
+
+  table.coverage td.line-coverage {
+    text-align: right;
+    padding-right: 10px;
+    min-width: 20px;
+  }
+
+  table.coverage td span.cline-any {
+    display: inline-block;
+    padding: 0 5px;
+    width: 100%;
+    height: 18px;
+  }
+
+  .low,
+  .cline-no {
+    background: #FCE1E5
+  }
+
+  .high,
+  .cline-yes {
+    background: rgb(230, 245, 208)
+  }
+
+  span.cline-neutral {
+    background: #eaeaea;
+  }
+
+  pre.prettyprint {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .el-main {
+    box-sizing: border-box;
+    display: block;
+    flex: 1;
+    flex-basis: auto;
+    overflow: auto;
+    padding: var(--el-main-padding)
+  }
+
+  .el-container {
+    min-height: 100vh;
+    height: 100%;
+  }
+
+  .footer {
+    font-size: small;
+  }
+
+  .el-row {
+    margin-bottom: 20px;
+  }
+
+  .el-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .el-col {
+    border-radius: 4px;
+  }
+
+  .green {
+    color: var(--el-color-success);
+  }
+
+  .red {
+    color: var(--el-color-error);
+  }
+
+  .linenums li {
+    height: 18px;
+    line-height: 18px;
+  }
+
+  li.L0,
+  li.L1,
+  li.L2,
+  li.L3,
+  li.L5,
+  li.L6,
+  li.L7,
+  li.L8 {
+    list-style-type: decimal
+  }
+
+  .el-col-5 {
+    max-width: 100%;
+  }
+
+  .el-col-3 {
+    max-width: 100%;
+  }
+
+</style>
+
+</html>

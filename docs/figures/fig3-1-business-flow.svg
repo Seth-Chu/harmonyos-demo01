@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="146mm" height="192.6mm" viewBox="0 0 1000 1326" version="1.1">
+  <title>图3.1 模块业务流程图 —— ISO 5807:1985 流程符号 / UML 2.5 活动图</title>
+  <desc>《栖居联动 DormLink》一次规则评估的完整业务流程：环境钳制、规则筛选、候选展开、优先级排序赋 seq、同设备冲突裁决、ExecutionRecord 生成、FIFO 裁剪、落盘与 UI 刷新；含越界 clamp、rejected=true、无命中、records 上限等边界分支。</desc>
+
+  <defs>
+    <marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10"
+            refX="9" refY="5" orient="auto" viewBox="0 0 10 10">
+      <path d="M0,0.5 L9.5,5 L0,9.5 Z" fill="#000000"/>
+    </marker>
+    <style type="text/css"><![CDATA[
+      text { font-family: Arial, "PingFang SC", "Heiti SC", "Songti SC", sans-serif; fill:#000000; }
+      .t20 { font-size:20px; } .t15 { font-size:15px; } .t14 { font-size:14px; }
+      .t13 { font-size:13px; } .t12 { font-size:12px; } .t11 { font-size:11px; }
+      .t10 { font-size:10.5px; }
+      .b { font-weight:700; } .i { font-style:italic; }
+      .act  { fill:#ffffff; stroke:#000000; stroke-width:1.7; }
+      .br   { fill:#f4f4f4; stroke:#000000; stroke-width:1.5; }
+      .dia  { fill:#ffffff; stroke:#000000; stroke-width:1.7; }
+      .flow { fill:none; stroke:#000000; stroke-width:1.5; marker-end:url(#ar); }
+      .conn { fill:none; stroke:#000000; stroke-width:1.2; stroke-dasharray:5 4; }
+      .note { fill:#ffffff; stroke:#000000; stroke-width:1.2; stroke-dasharray:6 4; }
+      .thin { fill:none; stroke:#000000; stroke-width:1.2; }
+      .bgw  { fill:#ffffff; stroke:none; }
+    ]]></style>
+  </defs>
+
+  <!-- ================= 左栏：符号图例 / 参与方 / 异常对照 ================= -->
+  <g>
+    <text class="t14 b" x="36" y="76">符号图例 / Legend</text>
+    <circle cx="48" cy="100" r="5" fill="#000000"/>
+    <text class="t11" x="62" y="104">实心圆：起始 Initial Node</text>
+    <circle cx="48" cy="126" r="6.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <circle cx="48" cy="126" r="2.6" fill="#000000"/>
+    <text class="t11" x="62" y="130">牛眼：终止 Activity Final</text>
+    <rect x="40" y="150" width="17" height="11" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <text class="t11" x="62" y="158">圆角矩形：活动 Action</text>
+    <polygon points="48,169 56,177 48,185 40,177" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <text class="t11" x="62" y="182">菱形：判断 / 汇合</text>
+    <path class="flow" d="M40,206 L58,206"/>
+    <text class="t11" x="62" y="210">实线箭头：控制流</text>
+    <text class="t11" x="36" y="236">「[条件]」：守卫条件 Guard</text>
+    <rect x="40" y="250" width="17" height="11" fill="#ffffff" stroke="#000000" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text class="t11" x="62" y="260">虚线框：注释 Note</text>
+    <rect x="40" y="274" width="17" height="11" rx="3" fill="#f4f4f4" stroke="#000000" stroke-width="1.2"/>
+    <text class="t11" x="62" y="284">浅灰框：边界 / 异常分支</text>
+
+    <text class="t14 b" x="36" y="318">参与方 / Partition</text>
+    <text class="t11" x="36" y="336">«M1» RuleEngine（纯逻辑）</text>
+    <text class="t11" x="36" y="352">«M2» Models &amp; Catalog</text>
+    <text class="t10" x="36" y="368">«M3» MockEnvironmentProvider</text>
+    <text class="t11" x="36" y="384">«M4» IStateRepository</text>
+    <text class="t11" x="36" y="400">«M5» DormLinkViewModel</text>
+    <text class="t11" x="36" y="416">«M6» UI 表示层（4 页签）</text>
+    <text class="t11" x="36" y="432">«M7» 本地单元测试（12 条）</text>
+    <text class="t11" x="36" y="448">«M8» 应用入口 / 冷启动装配</text>
+
+    <text class="t13 b" x="36" y="480">边界与异常（EX-01~EX-06）</text>
+    <text class="t10" x="36" y="500">EX-01 越界 clamp / rejected=true</text>
+    <text class="t10" x="36" y="518">EX-02 validateRule 拒绝保存</text>
+    <text class="t10" x="36" y="536">EX-03 无命中仍生成 1 条记录</text>
+    <text class="t10" x="36" y="554">EX-04 损坏回落 + 备份原串</text>
+    <text class="t10" x="36" y="572">EX-05 records ≤ 200 FIFO</text>
+    <text class="t10" x="36" y="590">EX-06 await save / flush 兜底</text>
+
+    <text class="t13 b" x="36" y="626">绘图规范</text>
+    <text class="t10" x="36" y="646">ISO 5807:1985 流程图符号</text>
+    <text class="t10" x="36" y="664">UML 2.5 活动图语义</text>
+    <text class="t10" x="36" y="682">黑白单色；线宽 0.5–1 pt</text>
+
+    <!-- EX-04 / EX-06 注释（虚线连接至落盘活动） -->
+    <rect class="note" x="30" y="1160" width="180" height="80" rx="4"/>
+    <text class="t11 b" x="38" y="1180">«note» EX-04 / EX-06</text>
+    <text class="t10" x="38" y="1198">冷启动 load() 校验失败 →</text>
+    <text class="t10" x="38" y="1214">app_state_backup + DEFAULT_STATE</text>
+    <text class="t10" x="38" y="1230">+ Toast；onBackground flush()</text>
+    <path class="conn" d="M210,1200 L230,1200"/>
+  </g>
+
+  <!-- ================= 栏目标题 ================= -->
+  <text class="t13 b" x="230" y="76">主流程：一次规则评估（PRD 第 6 章步 4）</text>
+  <text class="t13 b" x="710" y="76">边界 / 异常分支</text>
+
+  <!-- ================= 起始节点 ================= -->
+  <circle cx="460" cy="96" r="9" fill="#000000"/>
+  <path class="flow" d="M460,105 L460,131"/>
+
+  <!-- ================= 主干活动 ================= -->
+  <g>
+    <!-- A1 -->
+    <rect class="act" x="230" y="131" width="460" height="36" rx="8"/>
+    <text class="t14" x="244" y="153">«M6» 加载预设场景 / 拖动滑杆（Slider 仅松手时提交）</text>
+    <path class="flow" d="M460,167 L460,182"/>
+
+    <!-- A2 -->
+    <rect class="act" x="230" y="182" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="197">«M3» MockEnvironmentProvider.clamp(field, value)</text>
+    <text class="t13" x="244" y="212">按 7.2 的 min/max 限幅，更新 EnvironmentSnapshot</text>
+    <path class="flow" d="M460,218 L460,230"/>
+
+    <!-- D1 判断 -->
+    <polygon class="dia" points="460,230 605,252 460,274 315,252"/>
+    <text class="t12" x="460" y="249" text-anchor="middle">环境值越界 /</text>
+    <text class="t12" x="460" y="264" text-anchor="middle">非 isFinite？</text>
+    <path class="flow" d="M605,252 L710,252"/>
+    <rect class="bgw" x="607" y="238" width="104" height="13"/>
+    <text class="t10" x="609" y="248">[越界 / 非 isFinite]</text>
+    <path class="flow" d="M460,274 L460,295"/>
+    <text class="t10" x="470" y="290">[else]</text>
+
+    <!-- B1 分支：clamp -->
+    <rect class="br" x="710" y="226" width="240" height="52" rx="8"/>
+    <text class="t11" x="830" y="242" text-anchor="middle">钳到 7.2 合法区间</text>
+    <text class="t11" x="830" y="257" text-anchor="middle">Toast「已限制在 X–Y 范围」</text>
+    <text class="t11" x="830" y="272" text-anchor="middle">（EX-01 / T06）</text>
+
+    <!-- M1 汇合 -->
+    <polygon class="dia" points="460,295 469,304 460,313 451,304"/>
+    <path class="flow" d="M950,252 L972,252 L972,304 L469,304"/>
+    <path class="flow" d="M460,313 L460,339"/>
+
+    <!-- A3 -->
+    <rect class="act" x="230" y="339" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="354">«M5» 组装 EvaluateInput { snapshot, rules, devices,</text>
+    <text class="t13" x="244" y="369">sceneId, now, recordId }（now / recordId 由调用方传入）</text>
+    <path class="flow" d="M460,375 L460,390"/>
+
+    <!-- A4 -->
+    <rect class="act" x="230" y="390" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="413">«M1» 校验 snapshot 三项 isFinite 且在 7.2 区间</text>
+    <path class="flow" d="M460,426 L460,438"/>
+
+    <!-- D2 判断 -->
+    <polygon class="dia" points="460,438 605,460 460,482 315,460"/>
+    <text class="t12" x="460" y="457" text-anchor="middle">快照非法 /</text>
+    <text class="t12" x="460" y="472" text-anchor="middle">规则校验未过？</text>
+    <path class="flow" d="M605,460 L710,460"/>
+    <rect class="bgw" x="607" y="446" width="104" height="13"/>
+    <text class="t10" x="609" y="456">[非法快照 / 非法规则]</text>
+    <path class="flow" d="M460,482 L460,495"/>
+    <text class="t10" x="470" y="493">[else]</text>
+
+    <!-- B2 分支 + 终止 -->
+    <rect class="br" x="710" y="432" width="240" height="56" rx="8"/>
+    <text class="t11" x="830" y="448" text-anchor="middle">rejected=true：空 record</text>
+    <text class="t11" x="830" y="463" text-anchor="middle">不追加日志、不写盘、设备不变（EX-01）</text>
+    <text class="t11" x="830" y="478" text-anchor="middle">validateRule() 未过：红字拒绝保存（EX-02）</text>
+    <path class="flow" d="M830,488 L830,513"/>
+    <circle cx="830" cy="524" r="11" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+    <circle cx="830" cy="524" r="4.6" fill="#000000"/>
+    <text class="t10" x="830" y="546" text-anchor="middle">提示「环境数据非法」后终止</text>
+
+    <!-- A5 -->
+    <rect class="act" x="230" y="495" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="518">«M1» traceConditions() → conditionTraces（含未通过项）</text>
+    <path class="flow" d="M460,531 L460,547"/>
+
+    <!-- A6 -->
+    <rect class="act" x="230" y="547" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="570">«M1» 筛选 enabled=true 且全部条件 passed（AND）→ matchedRules</text>
+    <path class="flow" d="M460,583 L460,594"/>
+
+    <!-- D3 判断 -->
+    <polygon class="dia" points="460,594 605,616 460,638 315,616"/>
+    <text class="t12" x="460" y="613" text-anchor="middle">matchedRules</text>
+    <text class="t12" x="460" y="628" text-anchor="middle">为空？</text>
+    <path class="flow" d="M605,616 L710,616"/>
+    <rect class="bgw" x="607" y="602" width="104" height="13"/>
+    <text class="t10" x="609" y="612">[matchedRules 为空]</text>
+    <path class="flow" d="M460,638 L460,651"/>
+    <text class="t10" x="470" y="649">[else]</text>
+
+    <!-- B3 分支（汇入 A11 右端） -->
+    <rect class="br" x="710" y="590" width="240" height="52" rx="8"/>
+    <text class="t11" x="830" y="606" text-anchor="middle">仍生成 1 条 ExecutionRecord</text>
+    <text class="t11" x="830" y="621" text-anchor="middle">matchedRuleIds=[]、entries=[]</text>
+    <text class="t11" x="830" y="636" text-anchor="middle">设备不变（EX-03 / T04）</text>
+
+    <!-- 场景 A 算例（报告 §3.1 / PRD 7.5） -->
+    <rect class="note" x="710" y="758" width="240" height="160" rx="4"/>
+    <text class="t11 b" x="722" y="778">«example» 场景 A（PRD 7.5）</text>
+    <text class="t10" x="722" y="798">输入 32 / 78 / 120</text>
+    <text class="t10" x="722" y="816">命中 R3, R2, R1</text>
+    <text class="t10" x="722" y="834">entries=6（APPLY 4 / SUPPRESSED 2）</text>
+    <text class="t10" x="722" y="852">executionOrder=[1,2,3,6]</text>
+    <text class="t10" x="722" y="870">conflictCount=2</text>
+    <text class="t10" x="722" y="888">终态 light=DIM / fan=HIGH</text>
+    <text class="t10" x="722" y="902">ac=COOL / curtain=HALF</text>
+
+    <!-- A7 -->
+    <rect class="act" x="230" y="651" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="666">«M1» 展开 ActionCandidate[] { ruleId, ruleName, priority,</text>
+    <text class="t13" x="244" y="681">actionIndex, deviceId, targetState }</text>
+    <path class="flow" d="M460,687 L460,702"/>
+
+    <!-- A8 -->
+    <rect class="act" x="230" y="702" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="717">«M1» sortCandidates()：priority DESC → ruleId ASC → actionIndex ASC</text>
+    <text class="t13" x="244" y="732">排序后对全量候选（含 SUPPRESSED / NO_CHANGE）从 1 赋 seq</text>
+    <path class="flow" d="M460,738 L460,754"/>
+
+    <!-- A9 -->
+    <rect class="act" x="230" y="754" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="769">«M1» resolveConflicts()：同 deviceId 首候选为 winner</text>
+    <text class="t13" x="244" y="784">其余 SUPPRESSED + suppressedByRuleId + reason</text>
+    <path class="flow" d="M460,790 L460,802"/>
+
+    <!-- D4 判断 -->
+    <polygon class="dia" points="460,802 605,824 460,846 315,824"/>
+    <text class="t12" x="460" y="821" text-anchor="middle">targetState ===</text>
+    <text class="t12" x="460" y="836" text-anchor="middle">当前状态？</text>
+
+    <!-- 两个互斥活动 -->
+    <rect class="act" x="240" y="862" width="210" height="44" rx="8"/>
+    <text class="t13 b" x="345" y="880" text-anchor="middle">NO_CHANGE</text>
+    <text class="t11" x="345" y="896" text-anchor="middle">不产生 DeviceChange</text>
+
+    <rect class="act" x="470" y="862" width="220" height="44" rx="8"/>
+    <text class="t13 b" x="580" y="880" text-anchor="middle">APPLY</text>
+    <text class="t11" x="580" y="896" text-anchor="middle">DeviceChange + 更新 nextDevices</text>
+
+    <path class="flow" d="M460,846 L460,856 L345,856 L345,862"/>
+    <text class="t10" x="266" y="852">[是]</text>
+    <path class="flow" d="M460,846 L460,856 L580,856 L580,862"/>
+    <text class="t10" x="600" y="852">[else]</text>
+
+    <!-- M2 汇合 -->
+    <polygon class="dia" points="460,931 469,940 460,949 451,940"/>
+    <path class="flow" d="M345,906 L345,940 L451,940"/>
+    <path class="flow" d="M580,906 L580,940 L469,940"/>
+    <path class="flow" d="M460,949 L460,974"/>
+
+    <!-- A11 -->
+    <rect class="act" x="230" y="974" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="989">«M1» 组装 ExecutionRecord（7.4 / E9）</text>
+    <text class="t12" x="244" y="1004">conditionTraces / entries / deviceChanges / executionOrder / conflictCount</text>
+    <path class="flow" d="M950,616 L972,616 L972,992 L690,992"/>
+    <path class="flow" d="M460,1010 L460,1026"/>
+
+    <!-- A12 -->
+    <rect class="act" x="230" y="1026" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="1041">«M5» EvaluationResult → state.devices = nextDevices</text>
+    <text class="t13" x="244" y="1056">records.push(record)（每次合法评估固定 1 条）</text>
+    <path class="flow" d="M460,1062 L460,1074"/>
+
+    <!-- D5 判断 -->
+    <polygon class="dia" points="460,1074 605,1096 460,1118 315,1096"/>
+    <text class="t12" x="460" y="1093" text-anchor="middle">records.length</text>
+    <text class="t12" x="460" y="1108" text-anchor="middle">&gt; 200？</text>
+    <path class="flow" d="M605,1096 L710,1096"/>
+    <rect class="bgw" x="607" y="1082" width="104" height="13"/>
+    <text class="t10" x="609" y="1092">[records &gt; 200]</text>
+    <path class="flow" d="M460,1118 L460,1139"/>
+    <text class="t10" x="470" y="1134">[else]</text>
+
+    <!-- B5 分支 -->
+    <rect class="br" x="710" y="1070" width="240" height="52" rx="8"/>
+    <text class="t11" x="830" y="1086" text-anchor="middle">FIFO 淘汰最旧</text>
+    <text class="t11" x="830" y="1101" text-anchor="middle">records 上限 200；序列化前再裁剪</text>
+    <text class="t11" x="830" y="1116" text-anchor="middle">（EX-05 / T10）</text>
+
+    <!-- M3 汇合 -->
+    <polygon class="dia" points="460,1139 469,1148 460,1157 451,1148"/>
+    <path class="flow" d="M950,1096 L972,1096 L972,1148 L469,1148"/>
+    <path class="flow" d="M460,1157 L460,1182"/>
+
+    <!-- A13 -->
+    <rect class="act" x="230" y="1182" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="1197">«M4» await save(AppState)：put('app_state', JSON) + flush()</text>
+    <text class="t12" x="244" y="1212">先 await 落盘再反馈成功（EX-06）；onBackground 兜底 flush()</text>
+    <path class="flow" d="M460,1218 L460,1234"/>
+
+    <!-- A14 -->
+    <rect class="act" x="230" y="1234" width="460" height="36" rx="8"/>
+    <text class="t13" x="244" y="1249">«M6» syncFromModel() → @State 驱动重绘</text>
+    <text class="t12" x="244" y="1264">Toast「命中 3 条规则，4 台设备变化，2 处冲突」</text>
+    <path class="flow" d="M460,1270 L460,1293"/>
+
+    <!-- 终止节点 -->
+    <circle cx="460" cy="1304" r="11" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+    <circle cx="460" cy="1304" r="4.6" fill="#000000"/>
+  </g>
+
+  <!-- ================= 题注 ================= -->
+</svg>

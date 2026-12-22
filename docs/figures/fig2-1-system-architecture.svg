@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="146mm" height="172.6mm" viewBox="0 0 1000 1180" version="1.1">
+  <title>图2.1 系统架构图 —— UML 2.5 组件图 / 经典三层架构</title>
+  <desc>《栖居联动 DormLink》系统架构：表示层 M6/M8、业务逻辑层 M1/M2/M3/M5、数据层 M4/M7；含 UML 组件、提供/需求接口（棒棒糖/插座）、依赖、实现、组合与带序号的数据流。</desc>
+
+  <defs>
+    <marker id="arSolid" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13"
+            refX="11" refY="6" orient="auto" viewBox="0 0 12 12">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#000000"/>
+    </marker>
+    <marker id="arOpen" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13"
+            refX="11" refY="6" orient="auto" viewBox="0 0 12 12">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#000000" stroke-width="1.5"/>
+    </marker>
+    <marker id="arHollow" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15"
+            refX="13" refY="7" orient="auto" viewBox="0 0 14 14">
+      <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    </marker>
+    <g id="compGlyph">
+      <rect x="0" y="0" width="22" height="16" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+      <rect x="-6" y="3" width="7" height="4" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+      <rect x="-6" y="9" width="7" height="4" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    </g>
+    <style type="text/css"><![CDATA[
+      text { font-family: Arial, "PingFang SC", "Heiti SC", "Songti SC", sans-serif; fill:#000000; }
+      .t20 { font-size:20px; } .t18 { font-size:18px; } .t17 { font-size:17px; }
+      .t15 { font-size:15px; } .t14 { font-size:14px; } .t13 { font-size:13px; }
+      .t12 { font-size:12px; } .t11 { font-size:11px; }
+      .b { font-weight:700; } .i { font-style:italic; }
+      .cbox { fill:#ffffff; stroke:#000000; stroke-width:1.8; }
+      .dbox { fill:#ffffff; stroke:#000000; stroke-width:1.4; }
+      .nbox { fill:none; stroke:#000000; stroke-width:1.2; stroke-dasharray:6 4; }
+      .tab  { fill:#efefef; stroke:none; }
+      .sep  { fill:none; stroke:#000000; stroke-width:1.2; stroke-dasharray:8 5; }
+      .solid{ fill:none; stroke:#000000; stroke-width:1.6; marker-end:url(#arSolid); }
+      .dep  { fill:none; stroke:#000000; stroke-width:1.3; stroke-dasharray:7 5; marker-end:url(#arOpen); }
+      .real { fill:none; stroke:#000000; stroke-width:1.3; stroke-dasharray:7 5; marker-end:url(#arHollow); }
+      .thin { fill:none; stroke:#000000; stroke-width:1.3; }
+      .num  { fill:#ffffff; stroke:#000000; stroke-width:1.4; }
+      .bgw  { fill:#ffffff; stroke:none; }
+    ]]></style>
+  </defs>
+
+  <!-- ===== 层标题：虚线分隔线 + UML 风格选项卡 ===== -->
+  <line class="sep" x1="30" y1="64" x2="970" y2="64"/>
+  <rect class="tab" x="30" y="51" width="320" height="26"/>
+  <text class="t18 b" x="42" y="70">表示层  Presentation Layer</text>
+
+  <line class="sep" x1="30" y1="262" x2="970" y2="262"/>
+  <rect class="tab" x="30" y="249" width="356" height="26"/>
+  <text class="t18 b" x="42" y="268">业务逻辑层  Business Logic Layer</text>
+
+  <line class="sep" x1="30" y1="610" x2="970" y2="610"/>
+  <rect class="tab" x="30" y="597" width="286" height="26"/>
+  <text class="t18 b" x="42" y="616">数据层  Data Layer</text>
+
+  <!-- ===== 表示层组件 ===== -->
+  <g>
+    <rect class="cbox" x="50" y="92" width="440" height="124"/>
+    <rect x="58" y="100" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="452" y="100"/>
+    <text class="t14 i" x="72" y="113">«component»</text>
+    <text class="t18 b" x="72" y="139">M6  UI 页面（ArkUI 声明式 · 状态管理 V1）</text>
+    <line class="thin" x1="62" y1="150" x2="478" y2="150" stroke-width="1.2"/>
+    <text class="t14" x="72" y="172">Index(@Entry) · DashboardPage · RulesPage · ScenesPage</text>
+    <text class="t14" x="72" y="194">LogsPage · RuleEditPage · LogDetailPage · components/*</text>
+
+    <rect class="cbox" x="520" y="92" width="430" height="124"/>
+    <rect x="528" y="100" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="922" y="100"/>
+    <text class="t14 i" x="542" y="113">«component»</text>
+    <text class="t18 b" x="542" y="139">M8  应用入口 EntryAbility</text>
+    <line class="thin" x1="532" y1="150" x2="938" y2="150" stroke-width="1.2"/>
+    <text class="t14" x="542" y="172">装配 M4 / M1 / M3 / M5；await restore()</text>
+    <text class="t14" x="542" y="194">onBackground → await flush()；冷启动门禁 isReady</text>
+  </g>
+
+  <!-- ===== 业务逻辑层：数据结构 + 组合关系 ===== -->
+  <g>
+    <rect class="dbox" x="60" y="292" width="240" height="48"/>
+    <text class="t13 b" x="70" y="311">«data» AppState (E10)</text>
+    <text class="t12" x="70" y="330">唯一权威状态 SSOT</text>
+
+    <rect class="dbox" x="60" y="356" width="240" height="48"/>
+    <text class="t13 b" x="70" y="375">«data» ExecutionRecord (E9)</text>
+    <text class="t12" x="70" y="394">entries / deviceChanges / executionOrder</text>
+
+    <!-- 组合：实心菱形 -->
+    <line class="thin" x1="300" y1="316" x2="370" y2="316"/>
+    <polygon points="362,309 369,316 362,323 355,316" fill="#000000"/>
+    <line class="thin" x1="180" y1="340" x2="180" y2="356"/>
+    <polygon points="173,348 180,341 187,348 180,355" fill="#000000"/>
+    <text class="t11" x="190" y="352">0..200</text>
+
+    <rect class="cbox" x="370" y="292" width="330" height="112"/>
+    <rect x="378" y="300" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="668" y="298"/>
+    <text class="t13 i" x="392" y="311">«component»</text>
+    <text class="t11" x="512" y="311">+ AppContext «singleton»</text>
+    <text class="t17 b" x="392" y="335">M5  DormLinkViewModel</text>
+    <line class="thin" x1="382" y1="345" x2="688" y2="345" stroke-width="1.2"/>
+    <text class="t12" x="392" y="365">无装饰器纯类；编排事件 / 维护 AppState / 串行落盘</text>
+    <text class="t12" x="392" y="386">restore · runEvaluation · onEnvChange · selectScene</text>
+
+    <!-- 需求接口：插座 socket -->
+    <line class="thin" x1="620" y1="404" x2="620" y2="413"/>
+    <path class="thin" d="M612,413 Q620,401 628,413"/>
+    <text class="t11" x="634" y="420">«required» IStateRepository</text>
+
+    <rect class="cbox" x="50" y="432" width="230" height="120"/>
+    <rect x="58" y="440" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="252" y="440"/>
+    <text class="t13 i" x="70" y="453">«component»</text>
+    <text class="t17 b" x="70" y="476">M1  RuleEngine</text>
+    <line class="thin" x1="62" y1="486" x2="268" y2="486" stroke-width="1.2"/>
+    <text class="t12" x="70" y="505">evaluate / traceConditions</text>
+    <text class="t12" x="70" y="523">sortCandidates / resolveConflicts</text>
+    <text class="t12" x="70" y="541">validateRule；PRIORITY_FIRST</text>
+
+    <rect class="cbox" x="310" y="432" width="230" height="120"/>
+    <rect x="318" y="440" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="512" y="440"/>
+    <text class="t13 i" x="330" y="453">«component»</text>
+    <text class="t17 b" x="330" y="476">M2  Models &amp; Catalog</text>
+    <line class="thin" x1="322" y1="486" x2="528" y2="486" stroke-width="1.2"/>
+    <text class="t12" x="330" y="505">E1–E11 类型 / 设备与环境目录</text>
+    <text class="t12" x="330" y="523">DEFAULT_RULES(5) / PRESET_SCENES(3)</text>
+    <text class="t12" x="330" y="541">DEFAULT_STATE（纯内存常量）</text>
+
+    <rect class="cbox" x="730" y="432" width="220" height="120"/>
+    <rect x="738" y="440" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="922" y="440"/>
+    <text class="t13 i" x="750" y="453">«component»</text>
+    <text class="t14 b" x="740" y="476">M3  MockEnvironmentProvider</text>
+    <line class="thin" x1="742" y1="486" x2="938" y2="486" stroke-width="1.2"/>
+    <text class="t12" x="750" y="505">Provider：clamp(field, value)</text>
+    <text class="t12" x="750" y="523">setField / loadPreset / reset</text>
+    <text class="t12" x="750" y="541">零系统依赖 · 可注入</text>
+  </g>
+
+  <!-- ===== 依赖关系：虚线开放箭头 ===== -->
+  <path class="dep" d="M520,404 L520,432"/>
+  <text class="t11" x="526" y="422">«use»</text>
+  <path class="dep" d="M280,470 L310,470"/>
+  <path class="dep" d="M380,800 L340,800"/>
+
+  <!-- ===== 数据层组件 ===== -->
+  <g>
+    <rect class="cbox" x="50" y="640" width="250" height="104"/>
+    <rect x="58" y="648" width="7" height="7" fill="#000000"/>
+    <text class="t13 i" x="70" y="661">«interface»</text>
+    <text class="t17 b" x="70" y="684">IStateRepository（M4）</text>
+    <line class="thin" x1="62" y1="694" x2="288" y2="694" stroke-width="1.2"/>
+    <text class="t12" x="70" y="712">load() / save(state) / clearRecords()</text>
+    <text class="t12" x="70" y="732">readBackup()；JSON 白名单校验</text>
+
+    <rect class="cbox" x="380" y="640" width="280" height="104"/>
+    <rect x="388" y="648" width="7" height="7" fill="#000000"/>
+    <use xlink:href="#compGlyph" x="632" y="648"/>
+    <text class="t13 i" x="400" y="661">«component»</text>
+    <text class="t17 b" x="400" y="684">PreferencesStateRepository</text>
+    <line class="thin" x1="392" y1="694" x2="648" y2="694" stroke-width="1.2"/>
+    <text class="t12" x="400" y="712">M4 实现；唯一 @kit.ArkData 依赖</text>
+    <text class="t12" x="400" y="732">put + flush；损坏回落 + 备份原串</text>
+
+    <rect class="cbox" x="700" y="640" width="250" height="104"/>
+    <rect x="708" y="648" width="7" height="7" fill="#000000"/>
+    <text class="t13 i" x="720" y="661">«datastore»</text>
+    <text class="t17 b" x="720" y="684">Preferences</text>
+    <line class="thin" x1="712" y1="694" x2="938" y2="694" stroke-width="1.2"/>
+    <text class="t12" x="720" y="712">dormlink_state / app_state</text>
+    <text class="t12" x="720" y="732">app_state_backup / schemaVersion=1</text>
+
+    <!-- 提供接口：棒棒糖 + 插座装配 -->
+    <line class="thin" x1="300" y1="660" x2="330" y2="660"/>
+    <path class="thin" d="M330,652 Q318,660 330,668"/>
+    <circle cx="344" cy="660" r="8" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    <line class="thin" x1="352" y1="660" x2="380" y2="660"/>
+    <text class="t11" x="302" y="646">«assembly»</text>
+
+    <!-- 测试分区（虚线框） -->
+    <rect class="nbox" x="50" y="762" width="900" height="90"/>
+    <text class="t11 i" x="58" y="776">«test partition»</text>
+    <rect class="dbox" x="60" y="782" width="280" height="58" stroke-dasharray="6 4"/>
+    <text class="t13 b" x="70" y="802">InMemoryStateRepository（M4 替身）</text>
+    <text class="t12" x="70" y="822">seedCorrupt(raw) / readBackup()</text>
+    <rect class="dbox" x="380" y="782" width="560" height="58" stroke-dasharray="6 4"/>
+    <text class="t13 b" x="390" y="802">M7  本地单元测试（12 条：正常 6 / 边界 4 / 异常 2，@ohos/hypium）</text>
+    <text class="t12" x="390" y="822">依赖 M1 / M2 / M3 / M5 纯逻辑与 M4 替身；不触碰系统 API</text>
+
+    <!-- 实现关系：虚线空心三角 -->
+    <path class="real" d="M180,782 L180,744"/>
+    <text class="t11" x="188" y="766">..|&gt;</text>
+  </g>
+
+  <!-- ===== 带序号的数据流（实线箭头 + 数据名） ===== -->
+  <g>
+    <!-- ① M6 → M5 -->
+    <path class="solid" d="M470,216 L470,292"/>
+    <circle class="num" cx="470" cy="252" r="11"/>
+    <text class="t12 b" x="470" y="256" text-anchor="middle">1</text>
+    <rect class="bgw" x="484" y="222" width="196" height="18"/>
+    <text class="t12" x="488" y="235">① onEnvChange(field, value)</text>
+
+    <!-- ② M5 → M3 -->
+    <path class="solid" d="M700,340 L840,340 L840,432"/>
+    <circle class="num" cx="840" cy="386" r="11"/>
+    <text class="t12 b" x="840" y="390" text-anchor="middle">2</text>
+    <rect class="bgw" x="704" y="314" width="236" height="18"/>
+    <text class="t12" x="708" y="327">② setField(field, value, now) / clamp()</text>
+
+    <!-- ③ M5 → M1 -->
+    <path class="solid" d="M400,404 L180,432"/>
+    <circle class="num" cx="288" cy="418" r="11"/>
+    <text class="t12 b" x="288" y="422" text-anchor="middle">3</text>
+    <rect class="bgw" x="196" y="402" width="112" height="16"/>
+    <text class="t11" x="200" y="414">③ EvaluateInput</text>
+
+    <!-- ④ M1 → M5 -->
+    <path class="solid" d="M260,432 L500,404"/>
+    <circle class="num" cx="382" cy="418" r="11"/>
+    <text class="t12 b" x="382" y="422" text-anchor="middle">4</text>
+    <rect class="bgw" x="396" y="424" width="128" height="16"/>
+    <text class="t11" x="400" y="436">④ EvaluationResult</text>
+
+    <!-- ⑤ M5 → M4 -->
+    <path class="solid" d="M620,404 L620,640"/>
+    <circle class="num" cx="620" cy="500" r="11"/>
+    <text class="t12 b" x="620" y="504" text-anchor="middle">5</text>
+    <rect class="bgw" x="634" y="490" width="104" height="18"/>
+    <text class="t12" x="638" y="503">⑤ AppState</text>
+
+    <!-- ⑥ M4 → Preferences -->
+    <path class="solid" d="M660,692 L700,692"/>
+    <circle class="num" cx="680" cy="668" r="11"/>
+    <text class="t12 b" x="680" y="672" text-anchor="middle">6</text>
+    <rect class="bgw" x="676" y="622" width="274" height="18"/>
+    <text class="t11" x="680" y="635">⑥ put('app_state', JSON) + flush()</text>
+
+    <!-- ⑦ 冷启动恢复方向：Preferences → M4 → M5 → UI -->
+    <path class="solid" d="M950,700 L972,700 L972,190 L950,190"/>
+    <circle class="num" cx="972" cy="446" r="11"/>
+    <text class="t12 b" x="972" y="450" text-anchor="middle">7</text>
+    <rect class="bgw" x="690" y="222" width="270" height="18"/>
+    <text class="t12" x="694" y="235">⑦ 冷启动恢复：load() → await restore()</text>
+  </g>
+
+  <!-- ===== 图例 / 本人负责说明 ===== -->
+  <g>
+    <rect class="cbox" x="30" y="884" width="940" height="276"/>
+    <rect class="tab" x="30" y="871" width="196" height="26"/>
+    <text class="t18 b" x="42" y="890">图例 / Legend</text>
+    <line class="thin" x1="512" y1="898" x2="512" y2="1160" stroke-width="1.2"/>
+
+    <!-- 左栏：符号说明 -->
+    <use xlink:href="#compGlyph" x="48" y="906"/>
+    <text class="t12" x="80" y="918">«component» 组件（右上角为 UML 2.5 组件图标）</text>
+
+    <line class="thin" x1="48" y1="940" x2="66" y2="940"/>
+    <circle cx="70" cy="940" r="7" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <text class="t12" x="80" y="944">○ 棒棒糖 lollipop：提供接口 Provided Interface</text>
+
+    <line class="thin" x1="48" y1="966" x2="62" y2="966"/>
+    <path class="thin" d="M62,959 Q50,966 62,973"/>
+    <text class="t12" x="80" y="970">⊂ 插座 socket：需求接口 Required Interface</text>
+
+    <path class="dep" d="M48,992 L72,992"/>
+    <text class="t12" x="80" y="996">- - ▷ 虚线开放箭头 ..&gt;：依赖 Dependency</text>
+
+    <line class="thin" x1="48" y1="1018" x2="72" y2="1018"/>
+    <polygon points="55,1011 62,1018 55,1025 48,1018" fill="#000000"/>
+    <text class="t12" x="80" y="1022">◆— 实线菱形：组合 Composition（0..200）</text>
+
+    <path class="solid" d="M48,1044 L72,1044"/>
+    <text class="t12" x="80" y="1048">──▶ 实线箭头 + 序号：数据流 / 调用（线上标数据名）</text>
+
+    <path class="real" d="M48,1070 L72,1070"/>
+    <text class="t12" x="80" y="1074">- - ▷ 虚线空心三角 ..|&gt;：实现 Realization</text>
+
+    <!-- 左栏补充：纯逻辑红线 / 系统依赖收敛 -->
+    <line class="thin" x1="44" y1="1088" x2="500" y2="1088" stroke-width="1.2"/>
+    <text class="t12 b" x="44" y="1106">纯逻辑红线 / 系统依赖收敛（B1）</text>
+    <text class="t10" x="44" y="1124">M1/M2/M3/M5 + M4 接口与替身：零 @ohos.* / @kit.*、零装饰器</text>
+    <text class="t10" x="44" y="1140">系统依赖仅 M4 实现(@kit.ArkData) / M6(ArkUI) / M8(AbilityKit)</text>
+
+    <!-- 右栏：本人负责（统一标记图例） -->
+    <rect x="530" y="898" width="420" height="102" fill="#f6f6f6" stroke="#000000" stroke-width="2.0"/>
+    <rect x="538" y="906" width="8" height="8" fill="#000000"/>
+    <text class="t15 b" x="554" y="918">«本人负责：全部模块（独立完成）»</text>
+    <text class="t12" x="542" y="940">每个组件左上角 ■ 为统一标记（M1–M8 全覆盖）</text>
+    <text class="t12" x="542" y="958">独立完成，全部模块由本人设计、编码与集成；</text>
+    <text class="t12" x="542" y="976">需求分析、架构接口、源码、集成、12 条单测及</text>
+    <text class="t12" x="542" y="994">交付证据均由本人产生；无组队、无外部代做。</text>
+
+    <text class="t12 b" x="532" y="1016">报告正文四层 ↔ 本图 UML 三层（对照）</text>
+    <text class="t10" x="532" y="1034">界面层 → 表示层 Presentation（M6 页面与组件）</text>
+    <text class="t10" x="532" y="1050">状态编排层 → 业务逻辑层（M5 + AppContext）</text>
+    <text class="t10" x="532" y="1066">业务与数据层 → 业务逻辑层 + 数据层（M1/M2/M3/M4）</text>
+    <text class="t10" x="532" y="1082">应用入口与测试层 → 表示层 + 数据层（M8 / M7）</text>
+    <text class="t10" x="532" y="1102">数据流 ① onEnvChange ② setField/clamp ③ EvaluateInput</text>
+    <text class="t10" x="532" y="1118">④ EvaluationResult ⑤ AppState ⑥ app_state ⑦ load/restore</text>
+    <text class="t10" x="532" y="1138">M1 RuleEngine · M2 Models · M3 MockEnv · M4 StateRepository</text>
+    <text class="t10" x="532" y="1152">M5 ViewModel · M6 UI · M7 Local Unit Test · M8 EntryAbility</text>
+  </g>
+
+  <!-- ===== 题注 ===== -->
+</svg>
