@@ -83,10 +83,10 @@ export PATH="$NODE_HOME/bin:/Applications/DevEco-Studio.app/Contents/tools/ohpm/
 
 | 页面          | 截图        |
 | ----------- | --------- |
-| 设备总览（首页）    | ![alt text](image.png) |
-| 规则编排        | ![alt text](image-1.png) |
-| 场景演练        | ![alt text](image-2.png) |
-| 执行日志 / 日志详情 | ![alt text](image-3.png) |
+| 设备总览（首页）    | <img width="55" height="122" alt="image" src="https://github.com/user-attachments/assets/72ddd486-f476-445c-bd9d-a72067a37796" /> |
+| 规则编排        | <img width="54" height="120" alt="image" src="https://github.com/user-attachments/assets/dffdcc8c-fcae-46e1-958c-b933d5047089" /> |
+| 场景演练        | <img width="54" height="120" alt="image" src="https://github.com/user-attachments/assets/cb72e8d5-abb7-40b5-bc22-9fbbebc35945" />|
+| 执行日志 / 日志详情 | <img width="53" height="123" alt="image" src="https://github.com/user-attachments/assets/24016dc8-b854-439b-a5e6-3551583b625b" />|
 
 ---
 
